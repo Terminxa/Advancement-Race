@@ -1,1 +1,0 @@
-execute unless score started conditions matches 1 run function global:first_load2
