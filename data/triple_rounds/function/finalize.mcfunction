@@ -1,8 +1,11 @@
+function global:undo_first_load
+effect give @a minecraft:resistance 1 255 true
+effect give @a minecraft:regeneration 1 255 true
 $execute positioned $(spawn_x) $(feet) $(spawn_z) run fill ~1 ~ ~2 ~-1 ~ ~-2 minecraft:bedrock
 $execute positioned $(spawn_x) $(feet) $(spawn_z) run fill ~2 ~ ~1 ~-2 ~ ~-1 minecraft:bedrock
 $execute positioned $(spawn_x) $(spawn_y) $(spawn_z) run fill ~1 ~ ~2 ~-1 ~1 ~-2 minecraft:air
 $execute positioned $(spawn_x) $(spawn_y) $(spawn_z) run fill ~2 ~ ~1 ~-2 ~1 ~-1 minecraft:air
-$tp @a $(spawn_x) $(spawn_y) $(spawn_z)
+$tp @a $(spawn_x) $(spawn_y) $(spawn_z) 0 0
 $worldborder center $(spawn_x) $(spawn_z)
 $forceload remove $(spawn_x) $(spawn_z)
 $setworldspawn $(spawn_x) $(spawn_y) $(spawn_z)
