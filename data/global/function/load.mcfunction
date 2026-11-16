@@ -1,2 +1,3 @@
 scoreboard objectives add visible_scoreboard dummy
 scoreboard objectives add event_type dummy
+scoreboard objectives add scoring_mode trigger

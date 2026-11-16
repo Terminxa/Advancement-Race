@@ -14,4 +14,5 @@ $scoreboard players display numberformat size visible_scoreboard fixed {"text":"
 $playsound minecraft:entity.zombie_villager.cure ambient @a $(spawn_x) $(spawn_y) $(spawn_z)
 $scoreboard players set round time $(round_length)
 $scoreboard players display numberformat round visible_scoreboard fixed {"text":"1/$(total_rounds)","color":"dark_gray"}
+
 title @a title "§4§lROUND 1"

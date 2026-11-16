@@ -1,0 +1,10 @@
+tellraw @s {text:"Change the scoreboard's scoring mode:",color:"gold",bold:false,italic:false}
+tellraw @s {text:"Standard",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 11"}}
+tellraw @s {text:"Points",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 12"}}
+tellraw @s {text:"First Advancements",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 15"}}
+#tellraw @s {text:"Team",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 13"}}
+#tellraw @s {text:"Team Points",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 14"}}
+#tellraw @s {text:"First Advancements (Sum)",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 16"}}
+#tellraw @s {text:"First Advancements (Team)",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 17"}}
+#tellraw @s {text:"First Advancements (Team Sum)",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 18"}}
+tellraw @s {text:"Note: This change will show for all players",color:"gold",bold:false,italic:true}

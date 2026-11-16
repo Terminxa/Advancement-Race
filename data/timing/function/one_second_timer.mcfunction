@@ -1,3 +1,5 @@
+scoreboard players enable @a scoring_mode
+execute as @a[scores={scoring_mode=1..19}] run function global:trigger/scoring_mode
 scoreboard players remove event time 1
 function scoreboard:adv_bridge
 
