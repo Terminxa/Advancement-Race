@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:notice",
+  "title": "BACAP Event - Practice",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "You are not the host. Please wait for the host to make selections and start the event."
+  },
+  "can_close_with_escape": false
+}

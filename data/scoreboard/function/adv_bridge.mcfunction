@@ -1,0 +1,1 @@
+execute as @a store result score @s visible_scoreboard run scoreboard players get @s bac_advancements

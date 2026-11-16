@@ -1,0 +1,14 @@
+$execute positioned $(spawn_x) $(feet) $(spawn_z) run fill ~1 ~ ~2 ~-1 ~ ~-2 minecraft:bedrock
+$execute positioned $(spawn_x) $(feet) $(spawn_z) run fill ~2 ~ ~1 ~-2 ~ ~-1 minecraft:bedrock
+$execute positioned $(spawn_x) $(spawn_y) $(spawn_z) run fill ~1 ~ ~2 ~-1 ~1 ~-2 minecraft:air
+$execute positioned $(spawn_x) $(spawn_y) $(spawn_z) run fill ~2 ~ ~1 ~-2 ~1 ~-1 minecraft:air
+$tp @a $(spawn_x) $(spawn_y) $(spawn_z)
+$worldborder center $(spawn_x) $(spawn_z)
+$forceload remove $(spawn_x) $(spawn_z)
+$setworldspawn $(spawn_x) $(spawn_y) $(spawn_z)
+$scoreboard players display numberformat center visible_scoreboard fixed {"text":"$(spawn_x) $(spawn_z)","color":"dark_gray"}
+$scoreboard players display numberformat size visible_scoreboard fixed {"text":"$(border_size)","color":"dark_gray"}
+$playsound minecraft:entity.zombie_villager.cure ambient @a $(spawn_x) $(spawn_y) $(spawn_z)
+$scoreboard players set round time $(round_length)
+$scoreboard players display numberformat round visible_scoreboard fixed {"text":"1/$(total_rounds)","color":"dark_gray"}
+title @a title "§4§lROUND 1"

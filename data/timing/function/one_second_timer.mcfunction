@@ -1,0 +1,9 @@
+scoreboard players remove event time 1
+function scoreboard:adv_bridge
+
+execute store result storage bacap_practice event_hour int 1 run compute default integer {type:"minecraft:floor_div",left:{type:"minecraft:score",target:{type:"minecraft:fixed",name:"event"},score:"time"},right:3600}
+execute store result storage bacap_practice event_minute int 1 run compute default integer {type:"minecraft:mod",left:{type:"minecraft:floor_div",left:{type:"minecraft:score",target:{type:"minecraft:fixed",name:"event"},score:"time"},right:60},right:60}
+execute store result storage bacap_practice event_second int 1 run compute default integer {type:"minecraft:mod",left:{type:"minecraft:score",target:{type:"minecraft:fixed",name:"event"},score:"time"},right:60}
+function timing:time_display with storage bacap_practice
+execute if score triple_rounds event_type matches 1 run function triple_rounds:time
+schedule function timing:one_second_timer 1s

@@ -1,0 +1,18 @@
+{
+  "values": [
+    "#minecraft:leaves",
+    "minecraft:brown_mushroom",
+    "minecraft:red_mushroom",
+    "minecraft:shelf_mushroom",
+    "#minecraft:flowers",
+    "minecraft:air",
+    "minecraft:snow",
+    "minecraft:short_grass",
+    "minecraft:fern",
+    "minecraft:large_fern",
+    "minecraft:tall_grass",
+    "minecraft:short_dry_grass",
+    "minecraft:tall_dry_grass",
+    "minecraft:leaf_litter"
+  ]
+}

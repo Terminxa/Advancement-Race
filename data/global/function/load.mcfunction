@@ -1,0 +1,2 @@
+scoreboard objectives add visible_scoreboard dummy
+scoreboard objectives add event_type dummy

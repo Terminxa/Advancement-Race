@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "BACAP Event - Practice",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "Welcome to the BACAP Event Practice datapack. Please indicate if you are the host:"
+  },
+  "can_close_with_escape": false,
+  "pause": true,
+  "actions": [
+    {
+      "label": {
+        "text": "I am the host",
+        "color": "green"
+      },
+      "tooltip": "You will be responsible for configuring the event",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function global:dialog/host"
+      }
+    },
+    {
+      "label": {
+        "text": "I am not the host",
+        "color": "red"
+      },
+      "tooltip": "You will not have the ability to configure the event",
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "global:player"
+      }
+    }
+  ]
+}
