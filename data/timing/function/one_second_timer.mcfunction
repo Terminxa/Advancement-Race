@@ -8,4 +8,5 @@ execute store result storage bacap_practice event_minute int 1 run compute defau
 execute store result storage bacap_practice event_second int 1 run compute default integer {type:"minecraft:mod",left:{type:"minecraft:score",target:{type:"minecraft:fixed",name:"event"},score:"time"},right:60}
 function timing:time_display with storage bacap_practice
 execute if score triple_rounds event_type matches 1 run function triple_rounds:time
+execute if score round time matches 0 run function triple_rounds:begin
 schedule function timing:one_second_timer 1s

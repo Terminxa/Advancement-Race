@@ -1,3 +1,4 @@
+gamemode spectator @a
 gamerule advance_time false
 execute as @a run attribute @s minecraft:gravity base set 0.01
 tp @a ~ 320 ~ 90 90

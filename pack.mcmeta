@@ -1,6 +1,8 @@
 {
   "pack": {
+    "description": "Create your own BACAP Event!",
     "pack_format": 121,
-    "description": "triple rounds"
+    "min_format": 121,
+    "max_format": 121
   }
 }
