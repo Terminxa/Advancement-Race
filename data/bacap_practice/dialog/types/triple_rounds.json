@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "BACAP Event - Practice",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "You have selected the Rounds event type. Please set the following configuration options:"
+  },
+  "inputs": [
+    {
+      "type": "minecraft:number_range",
+      "key": "total_rounds",
+      "label": "Rounds",
+      "start": 2,
+      "end": 5,
+      "step": 1,
+      "initial": 3
+    }
+  ],
+  "actions": [
+    {
+      "label": "Start event!",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function bacap_practice:rounds/save_selected_rounds {\"total_rounds\":\"$(total_rounds)\"}"
+      }
+    }
+  ]
+}

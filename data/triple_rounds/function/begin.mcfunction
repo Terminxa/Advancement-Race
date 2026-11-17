@@ -1,3 +1,0 @@
-scoreboard players set triple_rounds event_type 1
-function triple_rounds:initialize
-function triple_rounds:test_location

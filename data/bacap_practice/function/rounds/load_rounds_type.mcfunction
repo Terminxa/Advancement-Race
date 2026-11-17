@@ -1,0 +1,3 @@
+scoreboard players set triple_rounds event_type 1
+function bacap_practice:rounds/randomize_border_size
+function bacap_practice:global/spawning/decide_spawn_coordinates

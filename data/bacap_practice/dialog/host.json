@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "BACAP Event - Practice",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "You are the host. Please configure the event:"
+  },
+  "inputs": [
+    {
+      "type": "minecraft:single_option",
+      "key": "type",
+      "label": "Event Type",
+      "options": [
+        {
+          "id": "1",
+          "display": "Rounds"
+        },
+        {
+          "id": "2",
+          "display": "Conveyor"
+        },
+        {
+          "id": "3",
+          "display": "Standard"
+        }
+      ]
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "time",
+      "label": "Length (Minutes)",
+      "start": 15,
+      "end": 300,
+      "step": 15,
+      "initial": 60
+    }
+  ],
+  "can_close_with_escape": false,
+  "pause": true,
+  "actions": [
+    {
+      "label": "Done",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function bacap_practice:global/spawning/assign_event_type {\"type\":\"$(type)\",\"time\":\"$(time)\"}"
+      }
+    }
+  ]
+}
