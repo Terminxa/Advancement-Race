@@ -6,6 +6,9 @@ scoreboard objectives add time dummy
 scoreboard objectives add conditions dummy
 scoreboard objectives add border dummy
 scoreboard objectives add number dummy
+scoreboard objectives add final_score_advs dummy
+scoreboard objectives add final_score_points dummy
+scoreboard objectives add final_score_first_advs dummy
 scoreboard players set 1 number 1
 scoreboard players set 2 number 2
 scoreboard players set 3 number 3

@@ -16,4 +16,5 @@ execute if score @s scoring_mode matches 15 run scoreboard players display numbe
 execute if score @s scoring_mode matches 16 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv (Sum)","color":"dark_gray"}
 execute if score @s scoring_mode matches 17 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv (Team)","color":"dark_gray"}
 execute if score @s scoring_mode matches 18 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv (Team Sum)","color":"dark_gray"}
+scoreboard objectives setdisplay sidebar visible_scoreboard
 scoreboard players set @s scoring_mode 0
