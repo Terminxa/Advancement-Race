@@ -1,4 +1,8 @@
 gamerule advance_time true
+gamerule advance_weather true
+gamerule reduced_debug_info false
+gamerule random_tick_speed 3
+
 execute as @a run attribute @s minecraft:gravity base set 0.08
 effect clear @a minecraft:blindness
 gamemode survival @a

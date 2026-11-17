@@ -1,5 +1,11 @@
 gamemode spectator @a
+
 gamerule advance_time false
+gamerule advance_weather false
+gamerule reduced_debug_info true
+gamerule spectators_generate_chunks false
+gamerule random_tick_speed 0
+
 execute as @a run attribute @s minecraft:gravity base set 0.01
 tp @a ~ 320 ~ 90 90
 spreadplayers ~ ~ 20 20 false @a
