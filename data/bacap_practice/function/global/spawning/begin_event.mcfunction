@@ -13,4 +13,5 @@ $scoreboard players display numberformat center visible_scoreboard fixed {"text"
 $scoreboard players display numberformat size visible_scoreboard fixed {"text":"$(border_size)","color":"dark_gray"}
 $playsound minecraft:entity.zombie_villager.cure ambient @a $(spawn_x) $(spawn_y) $(spawn_z)
 scoreboard objectives setdisplay sidebar visible_scoreboard
+title @a title {"text":"EVENT STARTED","color":"green","bold":true}
 execute if score id event_type matches 1 run function bacap_practice:rounds/begin_event_rounds_specific with storage bacap_practice

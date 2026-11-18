@@ -3,6 +3,7 @@ say ran function: global/load
 scoreboard objectives add scoring_mode trigger
 scoreboard objectives add visit_old_rounds trigger
 scoreboard objectives add join_team trigger
+scoreboard objectives add tp_spawn trigger
 
 scoreboard objectives add visible_scoreboard dummy "BACAP Event - Practice"
 scoreboard objectives add event_type dummy

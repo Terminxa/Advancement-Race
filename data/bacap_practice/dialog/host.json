@@ -21,7 +21,8 @@
         },
         {
           "id": "3",
-          "display": "Standard"
+          "display": "Standard",
+          "initial": true
         }
       ]
     },
