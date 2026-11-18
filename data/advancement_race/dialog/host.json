@@ -1,0 +1,137 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Advancement Race",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "You are the host. Please configure the event:"
+  },
+  "inputs": [
+    {
+      "type": "minecraft:single_option",
+      "key": "type",
+      "label": "Event Type",
+      "options": [
+        {
+          "id": "1",
+          "display": "Rounds"
+        },
+        {
+          "id": "2",
+          "display": "Conveyor"
+        },
+        {
+          "id": "3",
+          "display": "Standard",
+          "initial": true
+        }
+      ]
+    },
+    {
+      "type": "minecraft:single_option",
+      "key": "teams",
+      "label": "Teams",
+      "options": [
+        {
+          "id": "1",
+          "display": "Solos",
+          "initial": true
+        },
+        {
+          "id": "2",
+          "display": "Teams (Standard)"
+        },
+        {
+          "id": "3",
+          "display": "Teams (Cooperative)"
+        },
+        {
+          "id": "4",
+          "display": "Cooperative (no teams)"
+        }
+      ]
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "time",
+      "label": "Length (Minutes)",
+      "start": 15,
+      "end": 300,
+      "step": 15,
+      "initial": 60
+    },
+    {
+      "type": "minecraft:single_option",
+      "key": "late_players",
+      "label": "Late players",
+      "options": [
+        {
+          "id": "1",
+          "display": "Force Spectator"
+        },
+        {
+          "id": "2",
+          "display": "Player's choice"
+        }
+      ]
+    },
+    {
+      "type": "minecraft:single_option",
+      "key": "difficulty",
+      "label": "Difficulty",
+      "options": [
+        {
+          "id": "peaceful",
+          "display": "Peaceful"
+        },
+        {
+          "id": "easy",
+          "display": "Easy"
+        },
+        {
+          "id": "normal",
+          "display": "Normal"
+        },
+        {
+          "id": "hard",
+          "display": "Hard",
+          "initial": true
+        }
+      ]
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "immediate_respawn",
+      "label": "Immediate Respawn",
+      "initial": true
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "keep_inventory",
+      "label": "Keep Inventory",
+      "initial": true
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "locator_bar",
+      "label": "Locator Bar",
+      "initial": false
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "pvp",
+      "label": "PVP",
+      "initial": true
+    }
+  ],
+  "can_close_with_escape": false,
+  "pause": true,
+  "actions": [
+    {
+      "label": "Next",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function advancement_race:global/spawning/assign_event_type {\"type\":\"$(type)\",\"teams\":\"$(teams)\",\"time\":\"$(time)\",\"late_players\":\"$(late_players)\",\"difficulty\":\"$(difficulty)\",\"immediate_respawn\":\"$(immediate_respawn)\",\"keep_inventory\":\"$(keep_inventory)\",\"locator_bar\":\"$(locator_bar)\",\"pvp\":\"$(pvp)\"}"
+      }
+    }
+  ]
+}

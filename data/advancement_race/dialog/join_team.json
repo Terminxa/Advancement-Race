@@ -1,0 +1,173 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Advancement Race",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "Please join a team"
+  },
+  "inputs": [],
+  "can_close_with_escape": false,
+  "pause": true,
+  "actions": [
+    {
+      "label": {
+        "text": "Dark Red",
+        "color": "dark_red"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Red",
+        "color": "red"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 2"
+      }
+    },
+    {
+      "label": {
+        "text": "Gold",
+        "color": "gold"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 3"
+      }
+    },
+    {
+      "label": {
+        "text": "Yellow",
+        "color": "yellow"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 4"
+      }
+    },
+    {
+      "label": {
+        "text": "Green",
+        "color": "green"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 5"
+      }
+    },
+    {
+      "label": {
+        "text": "Dark Green",
+        "color": "dark_green"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 6"
+      }
+    },
+    {
+      "label": {
+        "text": "Aqua",
+        "color": "aqua"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 7"
+      }
+    },
+    {
+      "label": {
+        "text": "Dark Aqua",
+        "color": "dark_aqua"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 8"
+      }
+    },
+    {
+      "label": {
+        "text": "Blue",
+        "color": "blue"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 9"
+      }
+    },
+    {
+      "label": {
+        "text": "Dark Blue",
+        "color": "dark_blue"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 10"
+      }
+    },
+    {
+      "label": {
+        "text": "Light Purple",
+        "color": "light_purple"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 11"
+      }
+    },
+    {
+      "label": {
+        "text": "Dark Purple",
+        "color": "dark_purple"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 12"
+      }
+    },
+    {
+      "label": {
+        "text": "White",
+        "color": "white"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 13"
+      }
+    },
+    {
+      "label": {
+        "text": "Gray",
+        "color": "gray"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 14"
+      }
+    },
+    {
+      "label": {
+        "text": "Dark Gray",
+        "color": "dark_gray"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 15"
+      }
+    },
+    {
+      "label": {
+        "text": "Black",
+        "color": "black"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set 16"
+      }
+    }
+  ]
+}

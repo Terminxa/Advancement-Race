@@ -1,4 +1,0 @@
-say ran function: standard/load_standard_type
-
-function bacap_practice:standard/randomize_border_size
-function bacap_practice:global/spawning/decide_spawn_coordinates

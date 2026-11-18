@@ -1,0 +1,2 @@
+function advancement_race:scoreboard/countdown/round_calculate_time_left
+execute if score round time matches 0 run function advancement_race:rounds/switch_to_next_round
