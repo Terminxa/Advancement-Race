@@ -1,3 +1,5 @@
+say ran function: timers/1s_post_event
+
 schedule clear bacap_practice:timers/1s_event
 scoreboard players enable @a scoring_mode
 scoreboard players enable @a visit_old_rounds

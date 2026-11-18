@@ -1,3 +1,5 @@
+say ran function: global/conclude_event
+
 schedule clear bacap_practice:timers/1s_event
 gamemode spectator @a
 worldborder set 500000 0t

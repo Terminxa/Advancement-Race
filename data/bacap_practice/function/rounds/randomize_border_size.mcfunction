@@ -1,3 +1,5 @@
+say ran function: rounds/randomize_border_size
+
 execute store result score size border run random value 1..5
 execute if score size border matches 1 run worldborder set 800
 execute if score size border matches 1 run data modify storage bacap_practice border_size set value 800i

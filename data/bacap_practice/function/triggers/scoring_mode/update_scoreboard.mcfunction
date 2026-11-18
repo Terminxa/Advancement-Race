@@ -1,3 +1,5 @@
+say ran function: triggers/scoring_mode/update_scoreboard
+
 execute if score @s scoring_mode matches 1 run function bacap_practice:triggers/scoring_mode/tellraw
 execute if score @s scoring_mode matches 11 run scoreboard players set scoring_mode scoring_mode 11
 execute if score @s scoring_mode matches 12 run scoreboard players set scoring_mode scoring_mode 12

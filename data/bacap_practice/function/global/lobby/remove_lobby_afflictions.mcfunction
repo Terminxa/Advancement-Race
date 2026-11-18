@@ -1,3 +1,5 @@
+say ran function: global/lobby/remove_lobby_afflictions
+
 gamerule advance_time true
 gamerule advance_weather true
 gamerule reduced_debug_info false

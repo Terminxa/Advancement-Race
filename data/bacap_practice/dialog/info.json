@@ -1,0 +1,134 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "BACAP Event - Practice",
+  "external_title": "BACAP Event Practice - Info",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": [
+      {
+        "text": "",
+        "color": "white",
+        "bold": true
+      },
+      {
+        "text": "Credits",
+        "color": "gold"
+      },
+      "\n\n",
+      {
+        "player": {
+          "name": "Terminxa"
+        }
+      },
+      {
+        "text": " Terminxa",
+        "extra": [
+          {
+            "text": " - Hi I created this datapack I hope you like it :)",
+            "color": "white",
+            "bold": false
+          }
+        ],
+        "color": "#d162f5"
+      },
+      "\n\n",
+      {
+        "player": {
+          "name": "Cavinator1"
+        }
+      },
+      {
+        "text": " Cavinator1",
+        "extra": [
+          {
+            "text": " - Created BlazeandCave's Advancements Pack.",
+            "color": "white",
+            "bold": false
+          }
+        ],
+        "color": "#27E9D8"
+      },
+      "\n\n",
+      {
+        "player": {
+          "name": "6_Black_Bird_6"
+        }
+      },
+      {
+        "player": {
+          "name": "Ktano2o6o8"
+        }
+      },
+      {
+        "text": " 6_Black_Bird_6 ",
+        "extra": [
+          {
+            "text": "&",
+            "extra": [
+              {
+                "text": " Ktano2o6o8",
+                "extra": [
+                  {
+                    "text": " - Host the BAC Discord server events, which heavily inspired this datapack.",
+                    "color": "white",
+                    "bold": false
+                  }
+                ],
+                "color": "#A14EA7",
+                "bold": true
+              }
+            ],
+            "color": "gray",
+            "bold": false
+          }
+        ],
+        "color": "#FF9D00"
+      },
+      "\n\n",
+      {
+        "player": {
+          "texture": "minecraft:entity/player/slim/steve"
+        }
+      },
+      {
+        "text": " You!",
+        "extra": [
+          {
+            "text": " - Thanks for using my datapack I really appreciate it!! <3",
+            "color": "white",
+            "bold": false
+          }
+        ],
+        "color": "green"
+      },
+      {
+        "text": "\n\n\nNeed Help?",
+        "color": "red"
+      },
+      {
+        "text": "\n\nFeel free to send a message to @terminxa on Discord.",
+        "color": "#b34fec",
+        "bold": false
+      },
+      {
+        "text": "\n\nFor questions about BACAP, please join the Blaze and Cave Discord Server.",
+        "color": "#5865F2",
+        "bold": false
+      }
+    ],
+    "width": 350
+  },
+  "inputs": [],
+  "actions": [
+    {
+      "label": "BAC Discord Server",
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://discord.gg/blaze-and-cave-419383460600348673"
+      }
+    },
+    {
+      "label": "Exit"
+    }
+  ]
+}

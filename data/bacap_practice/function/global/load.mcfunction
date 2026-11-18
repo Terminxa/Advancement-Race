@@ -1,7 +1,11 @@
-scoreboard objectives add visible_scoreboard dummy "BACAP Event - Practice"
-scoreboard objectives add event_type dummy
+say ran function: global/load
+
 scoreboard objectives add scoring_mode trigger
 scoreboard objectives add visit_old_rounds trigger
+scoreboard objectives add join_team trigger
+
+scoreboard objectives add visible_scoreboard dummy "BACAP Event - Practice"
+scoreboard objectives add event_type dummy
 scoreboard objectives add time dummy
 scoreboard objectives add conditions dummy
 scoreboard objectives add border dummy

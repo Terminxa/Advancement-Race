@@ -1,3 +1,5 @@
+say ran function: triggers/scoring_mode/tellraw
+
 tellraw @s {text:"Change the scoreboard's scoring mode:",color:"gold",bold:false,italic:false}
 tellraw @s {text:"Standard",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 11"}}
 tellraw @s {text:"Points",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger scoring_mode set 12"}}

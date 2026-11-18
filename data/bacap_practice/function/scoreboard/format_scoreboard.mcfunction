@@ -1,3 +1,5 @@
+say ran function: scoreboard/format_scoreboard
+
 scoreboard players set time visible_scoreboard 10003
 scoreboard players set roundtime visible_scoreboard 10002
 scoreboard players set info visible_scoreboard 10001
