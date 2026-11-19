@@ -1,4 +1,4 @@
-say ran function: global/load
+#say ran function: global/load
 
 scoreboard objectives add scoring_mode trigger
 scoreboard objectives add visit_old_rounds trigger
@@ -18,6 +18,7 @@ scoreboard players set 2 number 2
 scoreboard players set 3 number 3
 scoreboard players set 4 number 4
 scoreboard players set 5 number 5
+scoreboard objectives add conveyor dummy
 
 data modify storage advancement_race round1_x set value 0
 data modify storage advancement_race round1_y set value 0
@@ -36,5 +37,4 @@ data modify storage advancement_race round5_y set value 0
 data modify storage advancement_race round5_z set value 0
 
 
-execute unless score started conditions matches 1 run function advancement_race:scoreboard/format_scoreboard
-execute unless score started conditions matches 1 run function advancement_race:global/lobby/force_lobby_afflictions
+execute unless score started conditions matches 1 run function advancement_race:global/lobby/setup

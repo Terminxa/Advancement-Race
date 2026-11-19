@@ -1,4 +1,4 @@
-say ran function: triggers/visit_old_rounds/tellraw
+#say ran function: triggers/visit_old_rounds/tellraw
 
 tellraw @s {text:"Visit previous rounds:",color:"gold",bold:false,italic:false}
 execute if score round conditions >= 1 number run tellraw @s {text:"Round 1",color:"gray",bold:0b,italic:0b,click_event:{action:"run_command",command:"trigger visit_old_rounds set 2"}}

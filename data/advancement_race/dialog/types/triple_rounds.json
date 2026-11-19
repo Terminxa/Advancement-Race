@@ -3,7 +3,7 @@
   "title": "Advancement Race",
   "body": {
     "type": "minecraft:plain_message",
-    "contents": "You have selected the Rounds event type. Please set the following configuration options:"
+    "contents": "You have selected the Rounds race type. Please set the following configuration options:"
   },
   "inputs": [
     {
@@ -16,9 +16,10 @@
       "initial": 3
     }
   ],
+  "can_close_with_escape": false,
   "actions": [
     {
-      "label": "Start event!",
+      "label": "Start race!",
       "action": {
         "type": "minecraft:dynamic/run_command",
         "template": "function advancement_race:rounds/save_selected_rounds {\"total_rounds\":\"$(total_rounds)\"}"

@@ -1,4 +1,4 @@
-say ran function: scoreboard/countdown/round_calculate_time_left
+#say ran function: scoreboard/countdown/round_calculate_time_left
 
 scoreboard players remove round time 1
 

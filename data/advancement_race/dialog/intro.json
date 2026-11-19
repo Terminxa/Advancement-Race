@@ -13,7 +13,7 @@
         "text": "I am the host",
         "color": "green"
       },
-      "tooltip": "You will be responsible for configuring the event",
+      "tooltip": "You will be responsible for configuring the race",
       "action": {
         "type": "minecraft:run_command",
         "command": "function advancement_race:dialog/lock_host_access"
@@ -24,7 +24,7 @@
         "text": "I am not the host",
         "color": "red"
       },
-      "tooltip": "You will not have the ability to configure the event",
+      "tooltip": "You will not have the ability to configure the race",
       "action": {
         "type": "minecraft:show_dialog",
         "dialog": "advancement_race:player"

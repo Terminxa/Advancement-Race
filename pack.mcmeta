@@ -1,6 +1,20 @@
 {
   "pack": {
-    "description": "Think fast, advance faster!",
+    "description": [
+      {
+        "atlas": "minecraft:gui",
+        "sprite": "minecraft:advancements/challenge_frame_obtained",
+        "color": "white"
+      },
+      {
+        "text": " Think fast, advance faster!",
+        "color": "gold"
+      },
+      {
+        "text": " BACAP is required.",
+        "color": "red"
+      }
+    ],
     "pack_format": 121,
     "min_format": 121,
     "max_format": 121

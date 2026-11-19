@@ -1,4 +1,4 @@
-say ran function: rounds/begin_event_rounds_specific
+#say ran function: rounds/begin_event_rounds_specific
 scoreboard players set roundtime visible_scoreboard 10002
 scoreboard players set round visible_scoreboard 9999
 scoreboard players display name roundtime visible_scoreboard {"text":"Round Ends","color":"gray"}

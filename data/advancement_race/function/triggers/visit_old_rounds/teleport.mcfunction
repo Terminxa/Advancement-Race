@@ -1,4 +1,4 @@
-say ran function: triggers/visit_old_rounds/teleport
+#say ran function: triggers/visit_old_rounds/teleport
 
 execute if score @s visit_old_rounds matches 1 run function advancement_race:triggers/visit_old_rounds/tellraw
 $execute if score @s visit_old_rounds matches 2 run tp @s $(round1_x) $(round1_y) $(round1_z)

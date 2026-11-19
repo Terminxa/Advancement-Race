@@ -1,4 +1,4 @@
-say ran function: global/lobby/force_lobby_afflictions
+#say ran function: global/lobby/force_lobby_afflictions
 
 gamemode spectator @a
 

@@ -3,13 +3,13 @@
   "title": "Advancement Race",
   "body": {
     "type": "minecraft:plain_message",
-    "contents": "You are the host. Please configure the event:"
+    "contents": "You are the host. Please configure the race:"
   },
   "inputs": [
     {
       "type": "minecraft:single_option",
       "key": "type",
-      "label": "Event Type",
+      "label": "Race Type",
       "options": [
         {
           "id": "1",

@@ -1,0 +1,2 @@
+function advancement_race:conveyor/randomize_border_size
+function advancement_race:global/spawning/decide_spawn_coordinates

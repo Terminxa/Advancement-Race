@@ -1,4 +1,4 @@
-say ran function: standard/randomize_border_size
+#say ran function: standard/randomize_border_size
 
 execute store result score size border run random value 2..5
 execute if score size border matches 2 run worldborder set 2500

@@ -1,4 +1,4 @@
-say ran function: global/spawning/find_spawn_y
+#say ran function: global/spawning/find_spawn_y
 
 $forceload add $(spawn_x) $(spawn_z)
 $execute positioned $(spawn_x) 319 $(spawn_z) positioned over motion_blocking_no_leaves run tp @a ~ ~ ~ 

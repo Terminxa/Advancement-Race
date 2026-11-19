@@ -1,4 +1,4 @@
-say ran function: timers/1s_event
+#say ran function: timers/1s_event
 
 scoreboard players enable @a scoring_mode
 execute as @a[scores={scoring_mode=1..19}] run function advancement_race:triggers/scoring_mode/update_scoreboard
@@ -11,6 +11,8 @@ execute store result storage advancement_race event_second int 1 run compute def
 function advancement_race:scoreboard/countdown/scoreboard_event_countdown with storage advancement_race
 
 execute if score id event_type matches 1 run function advancement_race:rounds/1s_timer_specific
+
+execute if score event time matches 300 run function advancement_race:global/time_warning
 
 execute if score event time matches 0 run function advancement_race:global/conclude_event with storage advancement_race
 schedule function advancement_race:timers/1s_event 1s

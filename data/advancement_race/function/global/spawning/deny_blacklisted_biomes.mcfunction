@@ -1,4 +1,4 @@
-say ran function: global/spawning/deny_blacklisted_biomes
+#say ran function: global/spawning/deny_blacklisted_biomes
 
 scoreboard players set met conditions 1
 $forceload add $(spawn_x) $(spawn_z)

@@ -1,0 +1,1 @@
+$scoreboard players display numberformat conveyorspeed visible_scoreboard fixed {"text":"$(conveyor_format_speed) blocks/sec","color":"dark_gray"}

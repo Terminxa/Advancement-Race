@@ -3,12 +3,13 @@
   "title": "Advancement Race",
   "body": {
     "type": "minecraft:plain_message",
-    "contents": "You have selected the Standard event type."
+    "contents": "You have selected the Standard race type."
   },
   "inputs": [],
+  "can_close_with_escape": false,
   "actions": [
     {
-      "label": "Start event!",
+      "label": "Start race!",
       "action": {
         "type": "minecraft:run_command",
         "command": "function advancement_race:standard/dialog_completion with storage advancement_race"

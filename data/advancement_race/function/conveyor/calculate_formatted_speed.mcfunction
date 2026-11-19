@@ -1,0 +1,2 @@
+$data modify storage advancement_race conveyor_format_speed set compute default float {type:"minecraft:div",left:{type:"minecraft:floor",input:{type:"minecraft:mul",inputs:[{type:"minecraft:constant",value:10},{type:"minecraft:div",left:20,right:$(conveyor_speed)}]}},right:10}
+function advancement_race:conveyor/format_speed with storage advancement_race

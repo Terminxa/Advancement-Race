@@ -1,0 +1,1 @@
+$execute if score time conveyor matches $(conveyor_speed) run function advancement_race:conveyor/conveyor_timer_move with storage advancement_race

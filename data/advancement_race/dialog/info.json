@@ -119,6 +119,8 @@
     "width": 350
   },
   "inputs": [],
+  "can_close_with_escape": true,
+  "pause": true,
   "actions": [
     {
       "label": "BAC Discord Server",

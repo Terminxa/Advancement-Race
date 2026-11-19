@@ -1,4 +1,4 @@
-say ran function: timers/1s_post_event
+#say ran function: timers/1s_post_event
 
 schedule clear advancement_race:timers/1s_event
 scoreboard players enable @a scoring_mode
