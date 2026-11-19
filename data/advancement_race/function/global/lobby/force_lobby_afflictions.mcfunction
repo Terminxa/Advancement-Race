@@ -1,5 +1,4 @@
 #say ran function: global/lobby/force_lobby_afflictions
-
 gamemode spectator @a
 
 gamerule advance_time false
@@ -13,4 +12,3 @@ tp @a ~ 320 ~ 90 90
 spreadplayers ~ ~ 20 20 false @a
 tp @a ~ 320 ~ 90 90
 effect give @a minecraft:blindness infinite 10 true
-schedule function advancement_race:global/lobby/begin_dialog_sequence 3s
