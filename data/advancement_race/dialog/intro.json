@@ -3,7 +3,7 @@
   "title": "Advancement Race",
   "body": {
     "type": "minecraft:plain_message",
-    "contents": "Welcome to the Advancement Race datapack. Please indicate if you are the host:"
+    "contents": "Welcome to the Advancement Race datapack. If you are the host, please confirm below. Otherwise, wait here."
   },
   "can_close_with_escape": false,
   "pause": true,
@@ -13,21 +13,10 @@
         "text": "I am the host",
         "color": "green"
       },
-      "tooltip": "You will be responsible for configuring the race",
+      "tooltip": "You will be responsible for configuring the race. Requires command access.",
       "action": {
         "type": "minecraft:run_command",
         "command": "function advancement_race:dialog/lock_host_access"
-      }
-    },
-    {
-      "label": {
-        "text": "I am not the host",
-        "color": "red"
-      },
-      "tooltip": "You will not have the ability to configure the race",
-      "action": {
-        "type": "minecraft:show_dialog",
-        "dialog": "advancement_race:player"
       }
     }
   ]

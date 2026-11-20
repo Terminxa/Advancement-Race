@@ -1,0 +1,4 @@
+schedule function advancement_race:global/lobby/begin_dialog_sequence 10s
+scoreboard players set first_player_joined conditions 1
+scoreboard players set lobby_progress conditions 0
+function advancement_race:scoreboard/format_scoreboard

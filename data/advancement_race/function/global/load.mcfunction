@@ -13,6 +13,8 @@ scoreboard objectives add number dummy
 scoreboard objectives add final_score_advs dummy
 scoreboard objectives add final_score_points dummy
 scoreboard objectives add final_score_first_advs dummy
+scoreboard objectives add joined_lobby dummy
+scoreboard objectives add rejoin_lobby dummy
 scoreboard players set 1 number 1
 scoreboard players set 2 number 2
 scoreboard players set 3 number 3
@@ -37,4 +39,4 @@ data modify storage advancement_race round5_y set value 0
 data modify storage advancement_race round5_z set value 0
 
 
-execute unless score started conditions matches 1 run function advancement_race:global/lobby/setup
+execute unless score started conditions matches 1 run function advancement_race:timers/10t_lobby

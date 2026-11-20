@@ -1,5 +1,5 @@
 #say ran function: global/spawning/begin_event
-schedule clear advancement_race:timers/10t_pre_event
+schedule clear advancement_race:timers/10t_lobby
 team remove host_temp
 # When teams are added, add them at this line
 execute if score round conditions matches 1 run function advancement_race:global/lobby/remove_lobby_afflictions
