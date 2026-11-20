@@ -1,0 +1,160 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Advancement Race",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "(Optional) Add team names:"
+  },
+  "inputs": [
+    {
+      "type": "minecraft:single_option",
+      "key": "team",
+      "label": "Team",
+      "options": [
+        {
+          "id": "Dark_Red",
+          "display": {
+            "text": "Dark Red",
+            "color": "dark_red"
+          }
+        },
+        {
+          "id": "Red",
+          "display": {
+            "text": "Red",
+            "color": "red"
+          }
+        },
+        {
+          "id": "Gold",
+          "display": {
+            "text": "Gold",
+            "color": "gold"
+          }
+        },
+        {
+          "id": "Yellow",
+          "display": {
+            "text": "Yellow",
+            "color": "yellow"
+          }
+        },
+        {
+          "id": "Green",
+          "display": {
+            "text": "Green",
+            "color": "green"
+          }
+        },
+        {
+          "id": "Dark_Green",
+          "display": {
+            "text": "Dark Green",
+            "color": "dark_green"
+          }
+        },
+        {
+          "id": "Aqua",
+          "display": {
+            "text": "Aqua",
+            "color": "aqua"
+          }
+        },
+        {
+          "id": "Dark_Aqua",
+          "display": {
+            "text": "Dark Aqua",
+            "color": "dark_aqua"
+          }
+        },
+        {
+          "id": "Blue",
+          "display": {
+            "text": "Blue",
+            "color": "blue"
+          }
+        },
+        {
+          "id": "Dark_Blue",
+          "display": {
+            "text": "Dark Blue",
+            "color": "dark_blue"
+          }
+        },
+        {
+          "id": "Light_Purple",
+          "display": {
+            "text": "Light Purple",
+            "color": "light_purple"
+          }
+        },
+        {
+          "id": "Dark_Purple",
+          "display": {
+            "text": "Dark Purple",
+            "color": "dark_purple"
+          }
+        },
+        {
+          "id": "White",
+          "display": {
+            "text": "White",
+            "color": "white"
+          }
+        },
+        {
+          "id": "Gray",
+          "display": {
+            "text": "Gray",
+            "color": "gray"
+          }
+        },
+        {
+          "id": "Dark_Gray",
+          "display": {
+            "text": "Dark Gray",
+            "color": "dark_gray"
+          }
+        },
+        {
+          "id": "Black",
+          "display": {
+            "text": "Black",
+            "color": "black"
+          }
+        }
+      ]
+    },
+    {
+      "type": "minecraft:text",
+      "key": "title",
+      "label": "Enter the name here:",
+      "max_length": 18
+    }
+  ],
+  "can_close_with_escape": false,
+  "pause": true,
+  "actions": [
+    {
+      "label": "Skip",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function advancement_race:teams/skip_rename"
+      }
+    },
+    {
+      "label": "Rename another team",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function advancement_race:teams/rename_another {\"team\":\"$(team)\",\"title\":\"$(title)\"}"
+      }
+    },
+    {
+      "label": "Done",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function advancement_race:teams/rename_team {\"team\":\"$(team)\",\"title\":\"$(title)\"}"
+      }
+    }
+  ]
+}

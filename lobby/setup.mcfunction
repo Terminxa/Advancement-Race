@@ -1,6 +1,0 @@
-function advancement_race:scoreboard/format_scoreboard
-function advancement_race:global/lobby/force_lobby_afflictions
-
-schedule function advancement_race:global/lobby/begin_dialog_sequence 10s
-
-function advancement_race:timers/10t_pre_event

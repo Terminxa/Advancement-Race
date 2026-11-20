@@ -1,0 +1,1 @@
+#dialog show @s advancement_race:types/standard
