@@ -1,7 +1,8 @@
 #say ran function: global/spawning/begin_event
 schedule clear advancement_race:timers/10t_lobby
 team remove host_temp
-# When teams are added, add them at this line
+function advancement_race:triggers/join_team/join_team
+scoreboard players reset @a join_team
 execute if score round conditions matches 1 run function advancement_race:global/lobby/remove_lobby_afflictions
 $execute positioned $(spawn_x) $(feet) $(spawn_z) run fill ~1 ~ ~2 ~-1 ~ ~-2 minecraft:bedrock
 $execute positioned $(spawn_x) $(feet) $(spawn_z) run fill ~2 ~ ~1 ~-2 ~ ~-1 minecraft:bedrock

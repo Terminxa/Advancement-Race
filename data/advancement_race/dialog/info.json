@@ -114,6 +114,17 @@
         "text": "\n\nFor questions about BACAP, please join the Blaze and Cave Discord Server.",
         "color": "#5865F2",
         "bold": false
+      },
+      "\n\n\n",
+      {
+        "text": "AI Usage",
+        "color": "aqua",
+        "bold": true
+      },
+      {
+        "text": "\n\nThis datapack does not contain any AI-generated code. Every feature was imagined and designed by humans.",
+        "color": "white",
+        "bold": false
       }
     ],
     "width": 350

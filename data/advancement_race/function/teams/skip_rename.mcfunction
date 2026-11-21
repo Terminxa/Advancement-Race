@@ -1,1 +1,2 @@
-#dialog show @s advancement_race:types/standard
+function advancement_race:global/spawning/open_type_dialog
+scoreboard players set host_type_dialog conditions 1

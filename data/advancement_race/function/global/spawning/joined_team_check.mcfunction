@@ -1,0 +1,2 @@
+execute as @a if score @s join_team >= 1 number if entity @s[team=!host_temp] run dialog show @s advancement_race:player
+execute as @a if score @s join_team >= 1 number if entity @s[team=host_temp] run function advancement_race:global/spawning/host_open_config

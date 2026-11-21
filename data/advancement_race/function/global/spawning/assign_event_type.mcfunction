@@ -5,15 +5,14 @@ $scoreboard players set id event_type $(type)
 
 $say Late players: $(late_players) but this doesnt work yet
 $say teams mode: $(teams) this also doesnt work yet lol
+
+$scoreboard players set teams conditions $(teams)
+
 $difficulty $(difficulty)
 $gamerule immediate_respawn $(immediate_respawn)
 $gamerule keep_inventory $(keep_inventory)
 $gamerule locator_bar $(locator_bar)
 $gamerule pvp $(pvp)
 
-
-
-
-execute if score id event_type matches 1 run dialog show @s advancement_race:types/triple_rounds
-execute if score id event_type matches 2 run dialog show @s advancement_race:types/conveyor
-execute if score id event_type matches 3 run dialog show @s advancement_race:types/standard
+execute if score teams conditions >= 2 number run function advancement_race:global/spawning/join_team
+execute if score teams conditions matches 1 run function advancement_race:global/spawning/open_type_dialog
