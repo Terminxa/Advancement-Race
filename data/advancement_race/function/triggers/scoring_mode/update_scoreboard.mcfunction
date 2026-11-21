@@ -10,13 +10,18 @@ execute if score @s scoring_mode matches 16 run scoreboard players set scoring_m
 execute if score @s scoring_mode matches 17 run scoreboard players set scoring_mode scoring_mode 17
 execute if score @s scoring_mode matches 18 run scoreboard players set scoring_mode scoring_mode 18
 
-execute if score @s scoring_mode matches 11 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Standard","color":"dark_gray"}
-execute if score @s scoring_mode matches 12 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Points","color":"dark_gray"}
-execute if score @s scoring_mode matches 13 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Team","color":"dark_gray"}
-execute if score @s scoring_mode matches 14 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Team Points","color":"dark_gray"}
-execute if score @s scoring_mode matches 15 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv","color":"dark_gray"}
-execute if score @s scoring_mode matches 16 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv (Sum)","color":"dark_gray"}
-execute if score @s scoring_mode matches 17 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv (Team)","color":"dark_gray"}
-execute if score @s scoring_mode matches 18 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv (Team Sum)","color":"dark_gray"}
+function advancement_race:triggers/scoring_mode/team_scoring_modes
+
+
+execute if score @s scoring_mode matches 11 run function advancement_race:triggers/scoring_mode/player_scoring_modes
+execute if score @s scoring_mode matches 12 run function advancement_race:triggers/scoring_mode/player_scoring_modes
+execute if score @s scoring_mode matches 15 run function advancement_race:triggers/scoring_mode/player_scoring_modes
+
+execute if score @s scoring_mode matches 13 run function advancement_race:triggers/scoring_mode/team_scoring_modes with storage advancement_race
+execute if score @s scoring_mode matches 14 run function advancement_race:triggers/scoring_mode/team_scoring_modes with storage advancement_race
+execute if score @s scoring_mode matches 16 run function advancement_race:triggers/scoring_mode/team_scoring_modes with storage advancement_race
+execute if score @s scoring_mode matches 17 run function advancement_race:triggers/scoring_mode/team_scoring_modes with storage advancement_race
+execute if score @s scoring_mode matches 18 run function advancement_race:triggers/scoring_mode/team_scoring_modes with storage advancement_race
+
 scoreboard objectives setdisplay sidebar visible_scoreboard
 scoreboard players set @s scoring_mode 0
