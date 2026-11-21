@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Advancement Race",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "It seems you do not have BlazeandCave's Advancements Pack installed. Please download it now to use Advancement Race."
+  },
+  "inputs": [],
+  "can_close_with_escape": true,
+  "pause": true,
+  "actions": [
+    {
+      "label": "Download BACAP",
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://www.planetminecraft.com/data-pack/blazeandcave-s-advancements-pack-1-12/"
+      }
+    }
+  ]
+}

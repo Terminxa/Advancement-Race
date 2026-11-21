@@ -1,0 +1,1 @@
+execute if score hidden bac_dont_count matches 1 run function advancement_race:global/load

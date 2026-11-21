@@ -1,5 +1,6 @@
 #say ran function: global/load
 
+schedule clear advancement_race:timers/3s_bac_check_fail
 scoreboard objectives add scoring_mode trigger
 scoreboard objectives add visit_old_rounds trigger
 scoreboard objectives add join_team trigger
@@ -38,5 +39,6 @@ data modify storage advancement_race round5_x set value 0
 data modify storage advancement_race round5_y set value 0
 data modify storage advancement_race round5_z set value 0
 
+scoreboard players set bacap_installed conditions 1
 
 execute unless score started conditions matches 1 run function advancement_race:timers/10t_lobby

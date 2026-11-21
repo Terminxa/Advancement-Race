@@ -1,5 +1,5 @@
 {
   "values": [
-    "advancement_race:global/load"
+    "advancement_race:global/load_check"
   ]
 }

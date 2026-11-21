@@ -1,0 +1,2 @@
+schedule function advancement_race:timers/3s_bac_check_fail 1s
+schedule function advancement_race:global/bacap_check 1t
