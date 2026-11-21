@@ -14,9 +14,17 @@ scoreboard objectives add number dummy
 scoreboard objectives add final_score_advs dummy
 scoreboard objectives add final_score_points dummy
 scoreboard objectives add final_score_first_advs dummy
+scoreboard objectives add final_score_team dummy
+scoreboard objectives add final_score_team_points dummy
+scoreboard objectives add final_score_first_advs_sum dummy
+scoreboard objectives add final_score_first_advs_team dummy
+scoreboard objectives add final_score_first_advs_team_sum dummy
+
+
 scoreboard objectives add joined_lobby dummy
 scoreboard objectives add rejoin_lobby dummy
 scoreboard objectives add joined_team dummy
+scoreboard objectives add active_teams dummy
 scoreboard players set 1 number 1
 scoreboard players set 2 number 2
 scoreboard players set 3 number 3

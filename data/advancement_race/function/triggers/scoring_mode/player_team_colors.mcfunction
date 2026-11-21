@@ -1,0 +1,16 @@
+execute as @a[team=bac_team_dark_red] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"dark_red"}
+execute as @a[team=bac_team_red] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"red"}
+execute as @a[team=bac_team_gold] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"gold"}
+execute as @a[team=bac_team_yellow] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"yellow"}
+execute as @a[team=bac_team_green] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"green"}
+execute as @a[team=bac_team_dark_green] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"dark_green"}
+execute as @a[team=bac_team_aqua] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"aqua"}
+execute as @a[team=bac_team_dark_aqua] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"dark_aqua"}
+execute as @a[team=bac_team_blue] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"blue"}
+execute as @a[team=bac_team_dark_blue] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"dark_blue"}
+execute as @a[team=bac_team_light_purple] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"light_purple"}
+execute as @a[team=bac_team_dark_purple] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"dark_purple"}
+execute as @a[team=bac_team_white] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"white"}
+execute as @a[team=bac_team_gray] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"gray"}
+execute as @a[team=bac_team_dark_gray] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"dark_gray"}
+execute as @a[team=bac_team_black] run scoreboard players display numberformat @s visible_scoreboard styled {"color":"black"}

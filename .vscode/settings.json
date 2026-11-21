@@ -1,0 +1,10 @@
+{
+    "mc-dp-icons.crownedFunctionsNames": [
+        "spawning/begin_event"
+    ],
+    "mc-dp-icons.crownedTickFunctionsNames": [],
+    "mc-dp-icons.loadFunctionNames": [],
+    "mc-dp-icons.crownedLoadFunctionsNames": [
+        "global/load"
+    ]
+}

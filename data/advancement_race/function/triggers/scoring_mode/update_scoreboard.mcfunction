@@ -10,9 +10,6 @@ execute if score @s scoring_mode matches 16 run scoreboard players set scoring_m
 execute if score @s scoring_mode matches 17 run scoreboard players set scoring_mode scoring_mode 17
 execute if score @s scoring_mode matches 18 run scoreboard players set scoring_mode scoring_mode 18
 
-function advancement_race:triggers/scoring_mode/team_scoring_modes
-
-
 execute if score @s scoring_mode matches 11 run function advancement_race:triggers/scoring_mode/player_scoring_modes
 execute if score @s scoring_mode matches 12 run function advancement_race:triggers/scoring_mode/player_scoring_modes
 execute if score @s scoring_mode matches 15 run function advancement_race:triggers/scoring_mode/player_scoring_modes

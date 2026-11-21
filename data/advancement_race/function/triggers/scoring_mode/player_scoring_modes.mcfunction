@@ -1,6 +1,9 @@
-execute if score @s scoring_mode matches 11 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Standard","color":"dark_gray"}
-execute if score @s scoring_mode matches 12 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Points","color":"dark_gray"}
-execute if score @s scoring_mode matches 15 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv","color":"dark_gray"}
+execute if score scoring_mode scoring_mode matches 11 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Standard","color":"dark_gray"}
+execute if score scoring_mode scoring_mode matches 12 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Points","color":"dark_gray"}
+execute if score scoring_mode scoring_mode matches 15 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv","color":"dark_gray"}
+
+scoreboard players display numberformat @a visible_scoreboard styled {"color":"gold"}
+execute if score teams conditions >= 2 number run function advancement_race:triggers/scoring_mode/player_team_colors
 
 scoreboard players reset Dark_Red_Team visible_scoreboard
 scoreboard players reset Red_Team visible_scoreboard

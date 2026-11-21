@@ -1,0 +1,16 @@
+bac_team_dark_red
+bac_team_red
+bac_team_gold
+bac_team_yellow
+bac_team_green
+bac_team_dark_green
+bac_team_aqua
+bac_team_dark_aqua
+bac_team_blue
+bac_team_dark_blue
+bac_team_light_purple
+bac_team_dark_purple
+bac_team_white
+bac_team_gray
+bac_team_dark_gray
+bac_team_black

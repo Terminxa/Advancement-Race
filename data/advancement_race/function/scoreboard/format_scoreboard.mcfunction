@@ -23,6 +23,3 @@ scoreboard players display numberformat version visible_scoreboard fixed {"text"
 scoreboard players display numberformat info visible_scoreboard blank
 scoreboard players display numberformat div2 visible_scoreboard blank
 scoreboard players display numberformat div3 visible_scoreboard blank
-
-scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Standard","color":"dark_gray"}
-scoreboard players set scoring_mode scoring_mode 11
