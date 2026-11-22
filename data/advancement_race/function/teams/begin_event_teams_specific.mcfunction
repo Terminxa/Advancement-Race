@@ -1,7 +1,7 @@
 #function advancement_race:teams/begin_event_teams_specific
 
 
-function advancement_race:triggers/join_team/join_team
+execute as @a run function advancement_race:triggers/join_team/join_team
 scoreboard players reset @a join_team
 function advancement_race:global/spawning/mark_teams
 scoreboard players set scoring_mode scoring_mode 13
