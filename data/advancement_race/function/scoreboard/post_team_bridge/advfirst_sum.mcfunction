@@ -1,0 +1,16 @@
+execute if score Dark_Red_Team final_score_first_advs_sum >= 1 number store result score Dark_Red_Team visible_scoreboard run scoreboard players get Dark_Red_Team final_score_first_advs_sum
+execute if score Red_Team final_score_first_advs_sum >= 1 number store result score Red_Team visible_scoreboard run scoreboard players get Red_Team final_score_first_advs_sum
+execute if score Gold_Team final_score_first_advs_sum >= 1 number store result score Gold_Team visible_scoreboard run scoreboard players get Gold_Team final_score_first_advs_sum
+execute if score Yellow_Team final_score_first_advs_sum >= 1 number store result score Yellow_Team visible_scoreboard run scoreboard players get Yellow_Team final_score_first_advs_sum
+execute if score Green_Team final_score_first_advs_sum >= 1 number store result score Green_Team visible_scoreboard run scoreboard players get Green_Team final_score_first_advs_sum
+execute if score Dark_Green_Team final_score_first_advs_sum >= 1 number store result score Dark_Green_Team visible_scoreboard run scoreboard players get Dark_Green_team final_score_first_advs_sum
+execute if score Aqua_Team final_score_first_advs_sum >= 1 number store result score Aqua_Team visible_scoreboard run scoreboard players get Aqua_Team final_score_first_advs_sum
+execute if score Dark_Aqua_Team final_score_first_advs_sum >= 1 number store result score Dark_Aqua_Team visible_scoreboard run scoreboard players get Dark_Aqua_Team final_score_first_advs_sum
+execute if score Blue_Team final_score_first_advs_sum >= 1 number store result score Blue_Team visible_scoreboard run scoreboard players get Blue_Team final_score_first_advs_sum
+execute if score Dark_Blue_Team final_score_first_advs_sum >= 1 number store result score Dark_Blue_Team visible_scoreboard run scoreboard players get Dark_Blue_Team final_score_first_advs_sum
+execute if score Light_Purple_Team final_score_first_advs_sum >= 1 number store result score Light_Purple_Team visible_scoreboard run scoreboard players get Light_Purple_Team final_score_first_advs_sum
+execute if score Dark_Purple_Team final_score_first_advs_sum >= 1 number store result score Dark_Purple_Team visible_scoreboard run scoreboard players get Dark_Purple_team final_score_first_advs_sum
+execute if score White_Team final_score_first_advs_sum >= 1 number store result score White_Team visible_scoreboard run scoreboard players get White_Team final_score_first_advs_sum
+execute if score Light_Gray_Team final_score_first_advs_sum >= 1 number store result score Light_Gray_Team visible_scoreboard run scoreboard players get Light_Gray_Team final_score_first_advs_sum
+execute if score Gray_Team final_score_first_advs_sum >= 1 number store result score Gray_Team visible_scoreboard run scoreboard players get Gray_Team final_score_first_advs_sum
+execute if score Black_Team final_score_first_advs_sum >= 1 number store result score Black_Team visible_scoreboard run scoreboard players get Black_Team final_score_first_advs_sum
