@@ -1,3 +1,2 @@
 dialog show @a advancement_race:time_too_late
 schedule function advancement_race:timers/3s_time_check_fail 3s
-scoreboard objectives remove gametime_temp
