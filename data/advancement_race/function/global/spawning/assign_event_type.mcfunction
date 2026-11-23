@@ -17,10 +17,13 @@ $gamerule pvp $(pvp)
 $execute if score $(player_list) number matches 1 run scoreboard objectives setdisplay list Health
 $execute if score $(player_list) number matches 2 run scoreboard objectives setdisplay list Deaths
 
-summon marker ~ ~ ~ {Tags:[config_silencer]}
 $execute as @e[tag=config_silencer] run function blazeandcave:config/trophies_$(trophies)
 $execute as @e[tag=config_silencer] run function blazeandcave:config/item_rewards_$(item_rewards)
-kill @e[tag=config_silencer]
+
+$execute if score $(teams) number matches 3 as @e[tag=config_silencer] run function blazeandcave:config/coop_on
+
+#kill @e[tag=config_silencer]
+forceload remove 0 0 0 0
 
 execute if score teams conditions >= 2 number run function advancement_race:global/spawning/join_team
 execute if score teams conditions matches 1 run function advancement_race:global/spawning/open_type_dialog
