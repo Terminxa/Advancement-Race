@@ -27,4 +27,5 @@ scoreboard players display numberformat div3 visible_scoreboard blank
 $scoreboard players display numberformat center visible_scoreboard fixed {"text":"$(spawn_x) $(spawn_z)","color":"dark_gray"}
 $scoreboard players display numberformat size visible_scoreboard fixed {"text":"$(border_size)","color":"dark_gray"}
 execute if score id event_type matches 2 run function advancement_race:conveyor/format_scoreboard_midtick with storage advancement_race
+execute if score id event_type matches 1 run function advancement_race:rounds/scoreboard_reformat with storage advancement_race
 execute if score event time matches 0 run function advancement_race:global/final_score_format

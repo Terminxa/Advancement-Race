@@ -1,11 +1,10 @@
 scoreboard players reset * visible_scoreboard
 function advancement_race:scoreboard/format_scoreboard_midgame with storage advancement_race
 
-execute if score scoring_mode scoring_mode matches 13 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Team","color":"dark_gray"}
-execute if score scoring_mode scoring_mode matches 14 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"Team Points","color":"dark_gray"}
-execute if score scoring_mode scoring_mode matches 16 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv (Sum)","color":"dark_gray"}
-execute if score scoring_mode scoring_mode matches 17 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv (Team)","color":"dark_gray"}
-execute if score scoring_mode scoring_mode matches 18 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Adv (Team Sum)","color":"dark_gray"}
+execute if score scoring_mode scoring_mode matches 13 run scoreboard players display numberformat bac_adv visible_scoreboard fixed [{atlas:"minecraft:gui",sprite:"minecraft:friends/friends"},{text:" Advs","color":dark_gray}]
+execute if score scoring_mode scoring_mode matches 14 run scoreboard players display numberformat bac_adv visible_scoreboard fixed [{atlas:"minecraft:gui",sprite:"minecraft:friends/friends"},{text:" Points","color":dark_gray}]
+execute if score scoring_mode scoring_mode matches 16 run scoreboard players display numberformat bac_adv visible_scoreboard fixed [{atlas:"minecraft:gui",sprite:"minecraft:friends/friends"},{text:" 1st Advs","color":dark_gray}]
+execute if score scoring_mode scoring_mode matches 18 run scoreboard players display numberformat bac_adv visible_scoreboard fixed [{atlas:"minecraft:gui",sprite:"minecraft:friends/friends"},{text:" Unique","color":dark_gray}]
 
 
 

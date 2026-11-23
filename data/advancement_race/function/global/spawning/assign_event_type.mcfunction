@@ -4,7 +4,6 @@ $data modify storage advancement_race time_config set compute default integer {t
 $scoreboard players set id event_type $(type)
 
 $say Late players: $(late_players) but this doesnt work yet
-$say teams mode: $(teams) this also doesnt work yet lol
 
 $scoreboard players set teams conditions $(teams)
 
@@ -20,10 +19,11 @@ $execute if score $(player_list) number matches 2 run scoreboard objectives setd
 $execute as @e[tag=config_silencer] run function blazeandcave:config/trophies_$(trophies)
 $execute as @e[tag=config_silencer] run function blazeandcave:config/item_rewards_$(item_rewards)
 
-$execute if score $(teams) number matches 3 as @e[tag=config_silencer] run function blazeandcave:config/coop_on
+$execute if score $(teams) number matches 3 as @e[tag=config_silencer] run function blazeandcave:config/coop_on_team
+$execute if score $(teams) number matches -1 as @e[tag=config_silencer] run function blazeandcave:config/coop_on
 
-#kill @e[tag=config_silencer]
+kill @e[tag=config_silencer]
 forceload remove 0 0 0 0
 
 execute if score teams conditions >= 2 number run function advancement_race:global/spawning/join_team
-execute if score teams conditions matches 1 run function advancement_race:global/spawning/open_type_dialog
+execute if score teams conditions <= 1 number run function advancement_race:global/spawning/open_type_dialog
