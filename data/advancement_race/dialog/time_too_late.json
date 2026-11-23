@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:notice",
+  "title": "Advancement Race",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "It seems you have tried to activate Advancement Race on an existing world. To protect your world, Advancement Race has not loaded. Please create a new world and add the datapack immediately upon creation."
+  },
+  "inputs": [],
+  "can_close_with_escape": true,
+  "after_action": "close",
+  "pause": false
+}
