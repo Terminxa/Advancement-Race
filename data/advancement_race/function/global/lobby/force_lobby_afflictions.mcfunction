@@ -1,4 +1,5 @@
 #say ran function: global/lobby/force_lobby_afflictions
+gamerule send_command_feedback false
 gamemode spectator @a
 
 gamerule advance_time false

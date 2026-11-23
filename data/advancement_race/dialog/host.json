@@ -76,6 +76,26 @@
     },
     {
       "type": "minecraft:single_option",
+      "key": "player_list",
+      "label": "Player List Display",
+      "options": [
+        {
+          "id": "1",
+          "display": "Hearts",
+          "initial": true
+        },
+        {
+          "id": "2",
+          "display": "Deaths"
+        },
+        {
+          "id": "0",
+          "display": "None"
+        }
+      ]
+    },
+    {
+      "type": "minecraft:single_option",
       "key": "difficulty",
       "label": "Difficulty",
       "options": [
@@ -97,6 +117,22 @@
           "initial": true
         }
       ]
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "item_rewards",
+      "label": "Item Rewards",
+      "initial": true,
+      "on_true": "on",
+      "on_false": "off"
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "trophies",
+      "label": "Trophies",
+      "initial": true,
+      "on_true": "on",
+      "on_false": "off"
     },
     {
       "type": "minecraft:boolean",
@@ -130,7 +166,7 @@
       "label": "Next",
       "action": {
         "type": "minecraft:dynamic/run_command",
-        "template": "function advancement_race:global/spawning/assign_event_type {\"type\":\"$(type)\",\"teams\":\"$(teams)\",\"time\":\"$(time)\",\"late_players\":\"$(late_players)\",\"difficulty\":\"$(difficulty)\",\"immediate_respawn\":\"$(immediate_respawn)\",\"keep_inventory\":\"$(keep_inventory)\",\"locator_bar\":\"$(locator_bar)\",\"pvp\":\"$(pvp)\"}"
+        "template": "function advancement_race:global/spawning/assign_event_type {\"type\":\"$(type)\",\"teams\":\"$(teams)\",\"time\":\"$(time)\",\"late_players\":\"$(late_players)\",\"difficulty\":\"$(difficulty)\",\"immediate_respawn\":\"$(immediate_respawn)\",\"keep_inventory\":\"$(keep_inventory)\",\"locator_bar\":\"$(locator_bar)\",\"pvp\":\"$(pvp)\",\"item_rewards\":\"$(item_rewards)\",\"player_list\":\"$(player_list)\",\"trophies\":\"$(trophies)\"}"
       }
     }
   ]

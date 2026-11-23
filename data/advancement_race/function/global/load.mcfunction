@@ -51,4 +51,7 @@ data modify storage advancement_race round5_z set value 0
 scoreboard players set bacap_installed conditions 1
 scoreboard players set time_valid conditions 1
 
+scoreboard objectives add Health health Health
+scoreboard objectives add Deaths deathCount Deaths
+
 execute unless score started conditions matches 1 run function advancement_race:timers/10t_lobby
