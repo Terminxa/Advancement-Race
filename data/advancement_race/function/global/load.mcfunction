@@ -32,6 +32,7 @@ scoreboard players set 2 number 2
 scoreboard players set 3 number 3
 scoreboard players set 4 number 4
 scoreboard players set 5 number 5
+scoreboard players set 25 number 25
 scoreboard objectives add conveyor dummy
 
 data modify storage advancement_race round1_x set value 0

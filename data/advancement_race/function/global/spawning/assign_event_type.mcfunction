@@ -13,6 +13,8 @@ $gamerule keep_inventory $(keep_inventory)
 $gamerule locator_bar $(locator_bar)
 $gamerule pvp $(pvp)
 
+$scoreboard players set goal conditions $(goal)
+
 $scoreboard players set player_list conditions $(player_list)
 
 $execute if score $(player_list) number matches 1 run scoreboard objectives setdisplay list Health

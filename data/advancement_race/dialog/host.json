@@ -95,6 +95,15 @@
       ]
     },
     {
+      "type": "minecraft:number_range",
+      "key": "goal",
+      "label": "Advancement Goal",
+      "start": 0,
+      "end": 1243,
+      "step": 1,
+      "initial": 0
+    },
+    {
       "type": "minecraft:single_option",
       "key": "difficulty",
       "label": "Difficulty",
@@ -166,7 +175,7 @@
       "label": "Next",
       "action": {
         "type": "minecraft:dynamic/run_command",
-        "template": "function advancement_race:global/spawning/assign_event_type {\"type\":\"$(type)\",\"teams\":\"$(teams)\",\"time\":\"$(time)\",\"late_players\":\"$(late_players)\",\"difficulty\":\"$(difficulty)\",\"immediate_respawn\":\"$(immediate_respawn)\",\"keep_inventory\":\"$(keep_inventory)\",\"locator_bar\":\"$(locator_bar)\",\"pvp\":\"$(pvp)\",\"item_rewards\":\"$(item_rewards)\",\"player_list\":\"$(player_list)\",\"trophies\":\"$(trophies)\"}"
+        "template": "function advancement_race:global/spawning/assign_event_type {\"type\":\"$(type)\",\"teams\":\"$(teams)\",\"time\":\"$(time)\",\"late_players\":\"$(late_players)\",\"difficulty\":\"$(difficulty)\",\"immediate_respawn\":\"$(immediate_respawn)\",\"keep_inventory\":\"$(keep_inventory)\",\"locator_bar\":\"$(locator_bar)\",\"pvp\":\"$(pvp)\",\"item_rewards\":\"$(item_rewards)\",\"player_list\":\"$(player_list)\",\"trophies\":\"$(trophies)\",\"goal\":\"$(goal)\"}"
       }
     }
   ]
