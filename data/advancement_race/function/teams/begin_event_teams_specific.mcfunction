@@ -2,6 +2,5 @@
 
 
 
-function advancement_race:global/spawning/mark_teams
 scoreboard players set scoring_mode scoring_mode 13
 function advancement_race:triggers/scoring_mode/team_scoring_modes with storage minecraft:advancement_race

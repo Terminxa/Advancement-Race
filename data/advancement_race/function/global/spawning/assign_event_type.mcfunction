@@ -5,6 +5,8 @@ $scoreboard players set id event_type $(type)
 
 $say Late players: $(late_players) but this doesnt work yet
 
+$scoreboard players set late_player conditions $(late_players)
+
 $scoreboard players set teams conditions $(teams)
 
 $difficulty $(difficulty)

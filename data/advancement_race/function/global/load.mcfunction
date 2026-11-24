@@ -11,6 +11,8 @@ scoreboard objectives add time dummy
 scoreboard objectives add conditions dummy
 scoreboard objectives add border dummy
 scoreboard objectives add number dummy
+scoreboard objectives add joined_on_time dummy
+scoreboard objectives add late_team_join dummy
 scoreboard objectives add final_score_advs dummy
 scoreboard objectives add final_score_points dummy
 scoreboard objectives add final_score_first_advs dummy

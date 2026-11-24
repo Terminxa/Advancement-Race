@@ -16,5 +16,7 @@ execute if score event time matches 300 run function advancement_race:global/tim
 
 execute if score event time matches 0 run function advancement_race:global/conclude_event with storage advancement_race
 
+execute as @a unless score @s joined_on_time matches 1 run function advancement_race:global/late_player/joined_late
+
 gamemode spectator @a[team=spectator]
 schedule function advancement_race:timers/1s_event 1s
