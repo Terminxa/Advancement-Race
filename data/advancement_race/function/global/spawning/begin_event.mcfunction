@@ -22,6 +22,7 @@ $scoreboard players display numberformat center visible_scoreboard fixed {"text"
 $scoreboard players display numberformat size visible_scoreboard fixed {"text":"$(border_size)","color":"dark_gray"}
 $playsound minecraft:entity.zombie_villager.cure ambient @a $(spawn_x) $(spawn_y) $(spawn_z)
 scoreboard objectives setdisplay sidebar visible_scoreboard
+execute if score player_list conditions matches 2 run scoreboard players display numberformat @a[team=!spectator] Deaths fixed [{atlas:"minecraft:gui",sprite:"minecraft:mob_effect/wither"}, {text:" 0",color:gold}]
 title @a title {"text":"RACE STARTED","color":"green","bold":true}
 execute if score id event_type matches 1 run function advancement_race:rounds/begin_event_rounds_specific with storage advancement_race
 execute if score id event_type matches 2 run function advancement_race:conveyor/begin_event_conveyor_specific

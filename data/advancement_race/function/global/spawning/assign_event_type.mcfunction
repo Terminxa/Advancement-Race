@@ -3,8 +3,6 @@
 $data modify storage advancement_race time_config set compute default integer {type:"minecraft:mul",inputs:[60,$(time)]}
 $scoreboard players set id event_type $(type)
 
-$say Late players: $(late_players) but this doesnt work yet
-
 $scoreboard players set late_player conditions $(late_players)
 
 $scoreboard players set teams conditions $(teams)
@@ -14,6 +12,8 @@ $gamerule immediate_respawn $(immediate_respawn)
 $gamerule keep_inventory $(keep_inventory)
 $gamerule locator_bar $(locator_bar)
 $gamerule pvp $(pvp)
+
+$scoreboard players set player_list conditions $(player_list)
 
 $execute if score $(player_list) number matches 1 run scoreboard objectives setdisplay list Health
 $execute if score $(player_list) number matches 2 run scoreboard objectives setdisplay list Deaths

@@ -1,0 +1,2 @@
+$scoreboard players display numberformat @s Deaths fixed [{atlas:"minecraft:gui",sprite:"minecraft:mob_effect/wither"}, {text:" $(death_count)",color:gold}]
+advancement revoke @s only advancement_race:technical/death

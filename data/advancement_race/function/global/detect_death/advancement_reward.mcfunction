@@ -1,0 +1,2 @@
+execute if score player_list conditions matches 2 store result storage advancement_race death_count int 1 run scoreboard players get @s Deaths
+execute if score player_list conditions matches 2 run function advancement_race:global/detect_death/update_list with storage advancement_race
