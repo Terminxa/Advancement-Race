@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Advancement Race",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "Please select if you want to play or spectate"
+  },
+  "inputs": [],
+  "can_close_with_escape": false,
+  "pause": true,
+  "actions": [
+    {
+      "label": {
+        "text": "Play",
+        "color": "green"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set -1"
+      }
+    },
+    {
+      "label": {
+        "text": "Spectate",
+        "color": "gray"
+      },
+      "tooltip": {
+        "text": "WARNING:",
+        "extra": [
+          {
+            "text": " This is a permanent action and cannot be undone.",
+            "color": "white",
+            "bold": false,
+            "italic": false
+          }
+        ],
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set -2"
+      }
+    }
+  ]
+}

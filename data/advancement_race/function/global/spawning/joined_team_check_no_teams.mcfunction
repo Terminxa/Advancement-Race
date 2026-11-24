@@ -1,0 +1,2 @@
+execute as @a unless score @s join_team matches 0 if entity @s[team=!host_temp] run dialog show @s advancement_race:player
+execute as @a unless score @s join_team matches 0 if entity @s[team=host_temp] run function advancement_race:global/spawning/host_open_config_no_teams

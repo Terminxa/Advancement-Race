@@ -26,4 +26,4 @@ kill @e[tag=config_silencer]
 forceload remove 0 0 0 0
 
 execute if score teams conditions >= 2 number run function advancement_race:global/spawning/join_team
-execute if score teams conditions <= 1 number run function advancement_race:global/spawning/open_type_dialog
+execute if score teams conditions <= 1 number run function advancement_race:global/spawning/play_or_spectate
