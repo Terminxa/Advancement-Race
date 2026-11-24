@@ -54,4 +54,8 @@ scoreboard players set time_valid conditions 1
 scoreboard objectives add Health health Health
 scoreboard objectives add Deaths deathCount Deaths
 
+team add spectator Spectators
+team modify spectator color gray
+team modify spectator prefix [{atlas:"minecraft:items",sprite:"minecraft:item/ender_eye",color:white}," "]
+
 execute unless score started conditions matches 1 run function advancement_race:timers/10t_lobby

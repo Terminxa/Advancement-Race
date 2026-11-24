@@ -168,6 +168,29 @@
         "type": "minecraft:run_command",
         "command": "trigger join_team set 16"
       }
+    },
+    {
+      "label": {
+        "text": "[Spectate]",
+        "color": "gray"
+      },
+      "tooltip": {
+        "text": "WARNING:",
+        "extra": [
+          {
+            "text": " This is a permanent action and cannot be undone.",
+            "color": "white",
+            "bold": false,
+            "italic": false
+          }
+        ],
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger join_team set -2"
+      }
     }
   ]
 }

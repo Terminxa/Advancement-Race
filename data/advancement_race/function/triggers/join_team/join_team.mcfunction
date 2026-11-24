@@ -1,5 +1,7 @@
 #say ran function: triggers/join_team/join_team
 
+execute if score @s join_team matches -2 run team join spectator @s
+
 execute if score @s join_team matches 1 run team join bac_team_dark_red @s
 execute if score @s join_team matches 2 run team join bac_team_red @s
 execute if score @s join_team matches 3 run team join bac_team_gold @s

@@ -8,7 +8,8 @@ execute if score scoring_mode scoring_mode matches 12 run scoreboard players dis
 execute if score scoring_mode scoring_mode matches 15 run scoreboard players display numberformat bac_adv visible_scoreboard fixed {"text":"1st Advs","color":"dark_gray"}
 execute if score scoring_mode scoring_mode matches 17 run scoreboard players display numberformat bac_adv visible_scoreboard fixed [{"text":"1st In ","color":"dark_gray"},{atlas:"minecraft:gui",sprite:"minecraft:friends/friends",color:white}]
 
-execute if score scoring_mode scoring_mode matches 11 as @a store result score @s visible_scoreboard run scoreboard players get @s bac_advancements
-execute if score scoring_mode scoring_mode matches 12 as @a store result score @s visible_scoreboard run scoreboard players get @s bac_advancements_points
-execute if score scoring_mode scoring_mode matches 15 as @a store result score @s visible_scoreboard run scoreboard players get @s bac_advfirst
-execute if score scoring_mode scoring_mode matches 17 as @a store result score @s visible_scoreboard run scoreboard players get @s bac_advfirst_team
+execute if score scoring_mode scoring_mode matches 11 as @a[team=!spectator] store result score @s visible_scoreboard run scoreboard players get @s bac_advancements
+execute if score scoring_mode scoring_mode matches 12 as @a[team=!spectator] store result score @s visible_scoreboard run scoreboard players get @s bac_advancements_points
+execute if score scoring_mode scoring_mode matches 15 as @a[team=!spectator] store result score @s visible_scoreboard run scoreboard players get @s bac_advfirst
+execute if score scoring_mode scoring_mode matches 17 as @a[team=!spectator] store result score @s visible_scoreboard run scoreboard players get @s bac_advfirst_team
+scoreboard players reset @a[team=spectator] visible_scoreboard

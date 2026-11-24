@@ -15,4 +15,6 @@ execute if score id event_type matches 1 run function advancement_race:rounds/1s
 execute if score event time matches 300 run function advancement_race:global/time_warning
 
 execute if score event time matches 0 run function advancement_race:global/conclude_event with storage advancement_race
+
+gamemode spectator @a[team=spectator]
 schedule function advancement_race:timers/1s_event 1s

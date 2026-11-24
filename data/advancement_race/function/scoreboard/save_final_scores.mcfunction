@@ -1,8 +1,8 @@
 #say ran function: scoreboard/save_final_scores
 
-execute as @a run execute store result score @s final_score_advs run scoreboard players get @s bac_advancements
-execute as @a run execute store result score @s final_score_points run scoreboard players get @s bac_advancements_points
-execute as @a run execute store result score @s final_score_first_advs run scoreboard players get @s bac_advfirst
+execute as @a[team=!spectator] run execute store result score @s final_score_advs run scoreboard players get @s bac_advancements
+execute as @a[team=!spectator] run execute store result score @s final_score_points run scoreboard players get @s bac_advancements_points
+execute as @a[team=!spectator] run execute store result score @s final_score_first_advs run scoreboard players get @s bac_advfirst
 
 function advancement_race:scoreboard/team_save_final_scores.mcfunction/final_score_team
 function advancement_race:scoreboard/team_save_final_scores.mcfunction/final_score_team_points

@@ -43,3 +43,5 @@ execute if score white active_teams > 1 number run scoreboard players display nu
 execute if score gray active_teams > 1 number run scoreboard players display numberformat Gray_Team visible_scoreboard styled {"color":"gray"}
 execute if score dark_gray active_teams > 1 number run scoreboard players display numberformat Dark_Gray_Team visible_scoreboard styled {"color":"dark_gray"}
 execute if score black active_teams > 1 number run scoreboard players display numberformat Black_Team visible_scoreboard styled {"color":"black"}
+
+scoreboard players reset @a[team=spectator] visible_scoreboard
