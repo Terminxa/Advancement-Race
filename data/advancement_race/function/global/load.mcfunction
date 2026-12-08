@@ -5,6 +5,8 @@ scoreboard objectives add scoring_mode trigger
 scoreboard objectives add visit_old_rounds trigger
 scoreboard objectives add join_team trigger
 scoreboard objectives add tp_spawn trigger
+scoreboard objectives add tp_conveyor trigger
+
 scoreboard objectives add visible_scoreboard dummy [{atlas:"minecraft:gui",sprite:"minecraft:advancements/challenge_frame_obtained"},{"text":" Advancement Race","color":gold}]
 scoreboard objectives add event_type dummy
 scoreboard objectives add time dummy
@@ -27,6 +29,7 @@ scoreboard objectives add joined_lobby dummy
 scoreboard objectives add rejoin_lobby dummy
 scoreboard objectives add joined_team dummy
 scoreboard objectives add active_teams dummy
+scoreboard players set 0 number 0
 scoreboard players set 1 number 1
 scoreboard players set 2 number 2
 scoreboard players set 3 number 3

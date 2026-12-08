@@ -1,0 +1,2 @@
+dialog clear @a
+function advancement_race:rounds/calculate_round_time with storage advancement_race

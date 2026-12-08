@@ -1,0 +1,1 @@
+function advancement_race:global/spawning/start_time_ticking with storage advancement_race

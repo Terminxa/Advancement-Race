@@ -1,0 +1,1 @@
+execute as @e[team=host_temp] run dialog show @s advancement_race:host

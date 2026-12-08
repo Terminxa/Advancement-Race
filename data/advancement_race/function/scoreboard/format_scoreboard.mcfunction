@@ -17,8 +17,8 @@ scoreboard players display name size visible_scoreboard {"text":"Size","color":"
 scoreboard players display name div2 visible_scoreboard {"text":""}
 scoreboard players display name bac_adv visible_scoreboard {"text":"Scores","color":"gray"}
 scoreboard players display name div3 visible_scoreboard {"text":""}
-scoreboard players display name version visible_scoreboard {"text":"MC 26.3","color":"gray"}
-scoreboard players display numberformat version visible_scoreboard fixed {"text":"BACAP 1.21","color":gray}
+scoreboard players display name version visible_scoreboard {"text":"MC 26.4","color":"gray"}
+scoreboard players display numberformat version visible_scoreboard fixed {"text":"BACAP 1.22","color":gray}
 
 scoreboard players display numberformat info visible_scoreboard blank
 scoreboard players display numberformat div2 visible_scoreboard blank
