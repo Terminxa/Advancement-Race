@@ -1,0 +1,2 @@
+tellraw @s [{color:gold,italic:true,text:"Tip: "},{color:gray,italic:false,text:"Use "},{text:"/trigger tp_conveyor add 10\n"},{color:gray,italic:false,text:"to skip forward 10 minutes. Works with\nany integer. Additionally, use"},{text:" set"},{color:gray,italic:false,text:" to\nskip to exactly 10 minutes.",italic:false}]
+scoreboard players set @s tp_conveyor_saved -1

@@ -1,2 +1,2 @@
-execute if score @s tp_conveyor matches -4 run say hi
-execute if score @s tp_conveyor >= 0 number run function advancement_race:triggers/tp_conveyor/tp_minute with storage advancement_race
+execute if score @s tp_conveyor matches -1 unless score @s tp_conveyor_saved = @s tp_conveyor run function advancement_race:triggers/tp_conveyor/message
+execute unless score @s tp_conveyor = @s tp_conveyor_saved if score @s tp_conveyor >= 0 number run function advancement_race:triggers/tp_conveyor/tp_minute with storage advancement_race

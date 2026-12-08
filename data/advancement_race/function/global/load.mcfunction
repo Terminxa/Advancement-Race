@@ -29,6 +29,7 @@ scoreboard objectives add joined_lobby dummy
 scoreboard objectives add rejoin_lobby dummy
 scoreboard objectives add joined_team dummy
 scoreboard objectives add active_teams dummy
+scoreboard players set -100 number -100
 scoreboard players set 0 number 0
 scoreboard players set 1 number 1
 scoreboard players set 2 number 2
@@ -59,6 +60,9 @@ scoreboard players set time_valid conditions 1
 
 scoreboard objectives add Health health Health
 scoreboard objectives add Deaths deathCount Deaths
+
+scoreboard objectives add tp_conveyor_x dummy
+scoreboard objectives add tp_conveyor_saved dummy
 
 team add spectator Spectators
 team modify spectator color gray

@@ -1,0 +1,5 @@
+execute store result storage advancement_race tp_conveyor float 1 run compute default float {type:"minecraft:add",inputs:[{type:"minecraft:mul",inputs:[{type:"minecraft:storage",storage:"advancement_race",path:"conveyor_format_speed_unrounded"},{type:"minecraft:mul",inputs:[60,{type:"minecraft:from_int",input:{type:"minecraft:score",target:"this",score:"tp_conveyor"}}]}]},{type:"minecraft:storage",storage:"advancement_race",path:"spawn_x"}]}
+execute store result storage advancement_race tp_conveyor_minutes int 1 run scoreboard players get @s tp_conveyor
+execute unless score @s tp_conveyor > total time run function advancement_race:triggers/tp_conveyor/teleport with storage advancement_race
+execute if score @s tp_conveyor > total time run tellraw @s {color:gold,text:"Cannot teleport to a time after the event ended."}
+execute if score @s tp_conveyor > total time run execute store result score @s tp_conveyor_saved run scoreboard players get @s tp_conveyor

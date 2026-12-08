@@ -1,5 +1,6 @@
 #say ran function: global/spawning/assign_event_type
 
+$scoreboard players set total time $(time)
 $data modify storage advancement_race time_config set compute default integer {type:"minecraft:mul",inputs:[60,$(time)]}
 $scoreboard players set id event_type $(type)
 
