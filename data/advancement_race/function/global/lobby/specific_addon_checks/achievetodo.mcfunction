@@ -1,0 +1,2 @@
+advancement grant impostor only achievetodo:abilities/attack_with_trident
+scoreboard players set a2d_check conditions 1

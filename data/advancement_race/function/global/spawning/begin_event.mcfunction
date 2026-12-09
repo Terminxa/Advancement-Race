@@ -28,3 +28,5 @@ title @a times 10 70 20
 title @a title {"text":"RACE STARTED","color":"green","bold":true}
 execute if score id event_type matches 1 run function advancement_race:rounds/begin_event_rounds_specific with storage advancement_race
 execute if score id event_type matches 2 run function advancement_race:conveyor/begin_event_conveyor_specific
+
+execute if score total_addons conditions matches 1..999 run function advancement_race:scoreboard/addons with storage advancement_race

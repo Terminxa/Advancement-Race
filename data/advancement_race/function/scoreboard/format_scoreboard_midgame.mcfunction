@@ -32,3 +32,4 @@ execute if score goal conditions >= 25 number run function advancement_race:glob
 execute if score id event_type matches 2 run function advancement_race:conveyor/format_scoreboard_midtick with storage advancement_race
 execute if score id event_type matches 1 run function advancement_race:rounds/scoreboard_reformat with storage advancement_race
 execute if score event time matches 0 run function advancement_race:global/final_score_format
+execute if score total_addons conditions matches 1..999 run function advancement_race:scoreboard/addons with storage advancement_race

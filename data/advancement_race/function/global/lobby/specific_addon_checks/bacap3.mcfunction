@@ -1,0 +1,2 @@
+advancement grant impostor only blazeandcave:technical/mind_stinger_stung
+scoreboard players set bacap3_check conditions 1

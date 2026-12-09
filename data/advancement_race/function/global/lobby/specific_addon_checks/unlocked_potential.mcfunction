@@ -1,0 +1,2 @@
+advancement grant impostor only bacapup:adventure/can_you_hear_it_from_here
+scoreboard players set unlocked_check conditions 1
