@@ -10,7 +10,7 @@ gamemode survival @s
 $tp @s $(spawn_x) $(spawn_y) $(spawn_z) 0 0
 
 $playsound minecraft:entity.zombie_villager.cure ambient @s $(spawn_x) $(spawn_y) $(spawn_z)
-title @a title {"text":"RACE JOINED","color":"green","bold":true}
+title @a title {"text":"RACE JOINED","color":"gold","bold":true}
 
 execute if score player_list conditions matches 2 run scoreboard players display numberformat @s Deaths fixed [{atlas:"minecraft:gui",sprite:"minecraft:mob_effect/wither"}, {text:" 0",color:gold}]
 $execute if score id event_type matches 1 run title @a title "§4§lJOINED ROUND $(current_round)"

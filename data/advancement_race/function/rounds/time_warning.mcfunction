@@ -1,0 +1,2 @@
+execute unless score event time = round time store result storage advancement_race time_remaining int 1 run compute default integer {type:"minecraft:div",left:{type:"minecraft:score",target:{type:"minecraft:fixed",name:"round"},score:"time"},right:60}
+execute unless score event time = round time run function advancement_race:rounds/time_warning_msg with storage advancement_race

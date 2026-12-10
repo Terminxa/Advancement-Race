@@ -117,13 +117,8 @@
       },
       "\n\n\n",
       {
-        "text": "AI Usage",
-        "color": "aqua",
-        "bold": true
-      },
-      {
-        "text": "\n\nThis datapack does not contain any AI-generated code. Every feature was conceptualized and designed by humans.",
-        "color": "white",
+        "text": "Datapack Version: 1.0\nFor MC 26.4 & BACAP 1.22",
+        "color": "gray",
         "bold": false
       }
     ],

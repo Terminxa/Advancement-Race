@@ -10,6 +10,6 @@ setworldspawn 0 80 0
 function advancement_race:global/final_score_format
 function advancement_race:scoreboard/save_final_scores
 playsound minecraft:ui.toast.challenge_complete ambient @a ~ ~ ~ 1 1.2 1
-title @a title {"text":"RACE OVER","color":"red","bold":true}
+title @a title {"text":"RACE OVER","color":"gold","bold":true}
 title @a subtitle {"text":"Scores are finalized.","color":"gray"}
 function advancement_race:timers/1s_post_event

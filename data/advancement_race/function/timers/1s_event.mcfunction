@@ -12,7 +12,13 @@ function advancement_race:scoreboard/countdown/scoreboard_event_countdown with s
 
 execute if score id event_type matches 1 run function advancement_race:rounds/1s_timer_specific
 
+# Time warnings
+execute if score event time matches 600 run function advancement_race:global/time_warning
 execute if score event time matches 300 run function advancement_race:global/time_warning
+execute if score event time matches 60 run function advancement_race:global/time_warning
+# ----
+
+execute if score event time matches 11 run function advancement_race:global/countdown/ending/1
 
 execute if score event time matches 0 run function advancement_race:global/conclude_event with storage advancement_race
 

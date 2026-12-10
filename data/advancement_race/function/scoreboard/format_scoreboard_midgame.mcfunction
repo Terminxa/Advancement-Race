@@ -11,6 +11,7 @@ scoreboard players set div3 visible_scoreboard -2
 scoreboard players set version visible_scoreboard -3
 
 scoreboard players display name time visible_scoreboard {"text":"Race Ends","color":"gray"}
+execute if score event time matches ..600 run scoreboard players display name time visible_scoreboard {"text":"Race Ends","color":"red"}
 scoreboard players display name info visible_scoreboard {"text":""}
 scoreboard players display name center visible_scoreboard {"text":"Center","color":"gray"}
 scoreboard players display name size visible_scoreboard {"text":"Size","color":"gray"}

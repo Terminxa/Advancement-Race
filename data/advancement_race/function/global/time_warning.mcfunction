@@ -1,3 +1,2 @@
-tellraw @a {"text":"5 minutes remain in the race.","color":red,"bold":true}
-playsound minecraft:block.note_block.bass ambient @a ~ ~ ~ 1 0.5 1
-scoreboard players display name time visible_scoreboard {"text":"Race Ends","color":"red"}
+execute store result storage advancement_race time_remaining int 1 run compute default integer {type:"minecraft:div",left:{type:"minecraft:score",target:{type:"minecraft:fixed",name:"event"},score:"time"},right:60}
+function advancement_race:global/time_warning_msg with storage advancement_race
