@@ -4,6 +4,8 @@ $scoreboard players set total time $(time)
 $data modify storage advancement_race time_config set compute default integer {type:"minecraft:mul",inputs:[60,$(time)]}
 $scoreboard players set id event_type $(type)
 
+$data modify storage advancement_race border_size set value $(border_size)
+
 $scoreboard players set late_player conditions $(late_players)
 
 $scoreboard players set teams conditions $(teams)

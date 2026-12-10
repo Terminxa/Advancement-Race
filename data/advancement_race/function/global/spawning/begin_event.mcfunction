@@ -16,6 +16,7 @@ $execute positioned $(spawn_x) $(spawn_y) $(spawn_z) run fill ~1 ~ ~2 ~-1 ~1 ~-2
 $execute positioned $(spawn_x) $(spawn_y) $(spawn_z) run fill ~2 ~ ~1 ~-2 ~1 ~-1 minecraft:air
 $tp @a $(spawn_x) $(spawn_y) $(spawn_z) 0 0
 $worldborder center $(spawn_x) $(spawn_z)
+$worldborder set $(border_size) 0t
 $forceload remove $(spawn_x) $(spawn_z)
 $setworldspawn $(spawn_x) $(spawn_y) $(spawn_z)
 $scoreboard players display numberformat center visible_scoreboard fixed {"text":"$(spawn_x) $(spawn_z)","color":"dark_gray"}

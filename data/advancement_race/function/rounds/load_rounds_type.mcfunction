@@ -1,4 +1,2 @@
 #say ran function: rounds/load_rounds_type
-
-function advancement_race:rounds/randomize_border_size
 function advancement_race:global/spawning/decide_spawn_coordinates

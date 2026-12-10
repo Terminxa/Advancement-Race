@@ -1,4 +1,2 @@
 #say ran function: standard/load_standard_type
-
-function advancement_race:standard/randomize_border_size
 function advancement_race:global/spawning/decide_spawn_coordinates

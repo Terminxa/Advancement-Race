@@ -9,7 +9,8 @@
     {
       "type": "minecraft:number_range",
       "key": "conveyor_speed",
-      "label": "Speed (ticks)",
+      "label": "",
+      "label_format": "Conveyor Speed: 1 block/%2$s ticks",
       "start": 5,
       "end": 200,
       "step": 5,
