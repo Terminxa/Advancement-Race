@@ -15,6 +15,13 @@
       "end": 200,
       "step": 5,
       "initial": 40
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "conveyor_compass",
+      "label": "HUD Conveyor Pointer (may lag)",
+      "on_true": "1",
+      "on_false": "0"
     }
   ],
   "can_close_with_escape": false,
@@ -23,7 +30,7 @@
       "label": "Start race!",
       "action": {
         "type": "minecraft:dynamic/run_command",
-        "template": "function advancement_race:conveyor/save_selected_conveyor {\"conveyor_speed\":\"$(conveyor_speed)\"}"
+        "template": "function advancement_race:conveyor/save_selected_conveyor {\"conveyor_speed\":\"$(conveyor_speed)\",\"conveyor_compass\":\"$(conveyor_compass)\"}"
       }
     }
   ]

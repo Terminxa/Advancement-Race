@@ -1,1 +1,2 @@
 function advancement_race:global/spawning/decide_spawn_coordinates
+execute if score conveyor_compass conditions matches 1 run function advancement_race:conveyor/10t_compass
