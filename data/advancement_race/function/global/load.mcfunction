@@ -23,7 +23,8 @@ scoreboard objectives add final_score_team_points dummy
 scoreboard objectives add final_score_first_advs_sum dummy
 scoreboard objectives add final_score_first_advs_team dummy
 scoreboard objectives add final_score_first_advs_team_sum dummy
-
+scoreboard objectives add hud_compass dummy
+scoreboard objectives add leave_check dummy
 
 scoreboard objectives add joined_lobby dummy
 scoreboard objectives add rejoin_lobby dummy

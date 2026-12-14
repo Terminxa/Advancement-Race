@@ -23,13 +23,13 @@ $scoreboard players set player_list conditions $(player_list)
 $execute if score $(player_list) number matches 1 run scoreboard objectives setdisplay list Health
 $execute if score $(player_list) number matches 2 run scoreboard objectives setdisplay list Deaths
 
-$execute as @e[tag=config_silencer] run function blazeandcave:config/trophies_$(trophies)
-$execute as @e[tag=config_silencer] run function blazeandcave:config/item_rewards_$(item_rewards)
+$execute as @e[type=marker,tag=config_silencer] run function blazeandcave:config/trophies_$(trophies)
+$execute as @e[type=marker,tag=config_silencer] run function blazeandcave:config/item_rewards_$(item_rewards)
 
-$execute if score $(teams) number matches 3 as @e[tag=config_silencer] run function blazeandcave:config/coop_on_team
-$execute if score $(teams) number matches -1 as @e[tag=config_silencer] run function blazeandcave:config/coop_on
+$execute if score $(teams) number matches 3 as @e[type=marker,tag=config_silencer] run function blazeandcave:config/coop_on_team
+$execute if score $(teams) number matches -1 as @e[type=marker,tag=config_silencer] run function blazeandcave:config/coop_on
 
-kill @e[tag=config_silencer]
+kill @e[type=marker,tag=config_silencer]
 forceload remove 0 0 0 0
 
 execute if score teams conditions >= 2 number run function advancement_race:global/spawning/join_team

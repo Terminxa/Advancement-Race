@@ -1,5 +1,5 @@
 #say ran function: scoreboard/format_scoreboard
-
+scoreboard players reset * visible_scoreboard
 scoreboard players set time visible_scoreboard 10003
 scoreboard players set info visible_scoreboard 10001
 scoreboard players set center visible_scoreboard 10000
@@ -29,6 +29,9 @@ $scoreboard players display numberformat center visible_scoreboard fixed {"text"
 $scoreboard players display numberformat size visible_scoreboard fixed {"text":"$(border_size)","color":"dark_gray"}
 
 execute if score goal conditions >= 25 number run function advancement_race:global/advancement_goal
+
+function advancement_race:scoreboard/adv_score_bridge
+function advancement_race:scoreboard/countdown/scoreboard_event_countdown with storage advancement_race
 
 execute if score id event_type matches 2 run function advancement_race:conveyor/format_scoreboard_midtick with storage advancement_race
 execute if score id event_type matches 1 run function advancement_race:rounds/scoreboard_reformat with storage advancement_race

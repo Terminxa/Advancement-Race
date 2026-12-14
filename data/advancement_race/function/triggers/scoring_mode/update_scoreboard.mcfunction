@@ -1,5 +1,5 @@
 #say ran function: triggers/scoring_mode/update_scoreboard
-
+execute if score @s scoring_mode matches 10..19 run function advancement_race:scoreboard/format_scoreboard_midgame with storage advancement_race
 execute if score @s scoring_mode matches 1 run function advancement_race:triggers/scoring_mode/tellraw
 execute if score @s scoring_mode matches 11 run scoreboard players set scoring_mode scoring_mode 11
 execute if score @s scoring_mode matches 12 run scoreboard players set scoring_mode scoring_mode 12

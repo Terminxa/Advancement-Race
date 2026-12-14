@@ -9,7 +9,5 @@ scoreboard players display name conveyoraxis visible_scoreboard {"text":"Directi
 function advancement_race:conveyor/calculate_formatted_speed with storage advancement_race
 scoreboard players display numberformat conveyoraxis visible_scoreboard fixed {"text":"+X (East)","color":"dark_gray"}
 
-function advancement_race:conveyor/hud_compass_setup
-
 data modify storage advancement_race conveyor_x set from storage advancement_race spawn_x
 function advancement_race:conveyor/conveyor_timer with storage advancement_race

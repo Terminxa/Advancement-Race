@@ -1,5 +1,3 @@
-scoreboard players reset * visible_scoreboard
-function advancement_race:scoreboard/format_scoreboard_midgame with storage advancement_race
 scoreboard players display numberformat @a visible_scoreboard styled {"color":"gold"}
 execute if score teams conditions >= 2 number run function advancement_race:triggers/scoring_mode/player_team_colors
 

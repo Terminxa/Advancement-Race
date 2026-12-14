@@ -1,6 +1,3 @@
-scoreboard players reset * visible_scoreboard
-function advancement_race:scoreboard/format_scoreboard_midgame with storage advancement_race
-
 execute if score scoring_mode scoring_mode matches 13 run scoreboard players display numberformat bac_adv visible_scoreboard fixed [{"color":"dark_gray",sprite:"minecraft:pause_menu/other_players",atlas:"minecraft:gui"},{text:" Advs","color":dark_gray}]
 execute if score scoring_mode scoring_mode matches 14 run scoreboard players display numberformat bac_adv visible_scoreboard fixed [{"color":"dark_gray",sprite:"minecraft:pause_menu/other_players",atlas:"minecraft:gui"},{text:" Points","color":dark_gray}]
 execute if score scoring_mode scoring_mode matches 16 run scoreboard players display numberformat bac_adv visible_scoreboard fixed [{"color":"dark_gray",sprite:"minecraft:pause_menu/other_players",atlas:"minecraft:gui"},{text:" 1st Advs","color":dark_gray}]
@@ -44,4 +41,4 @@ execute if score gray active_teams > 1 number run scoreboard players display num
 execute if score dark_gray active_teams > 1 number run scoreboard players display numberformat Dark_Gray_Team visible_scoreboard styled {"color":"dark_gray"}
 execute if score black active_teams > 1 number run scoreboard players display numberformat Black_Team visible_scoreboard styled {"color":"black"}
 
-scoreboard players reset @a[team=spectator] visible_scoreboard
+scoreboard players reset @a visible_scoreboard

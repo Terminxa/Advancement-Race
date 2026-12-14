@@ -1,1 +1,1 @@
-execute as @e[team=host_temp] run dialog show @s advancement_race:host
+execute as @a[team=host_temp] run dialog show @s advancement_race:host

@@ -15,4 +15,5 @@ execute if score Light_Gray_Team bac_advancements_team >= 1 number store result 
 execute if score Gray_Team bac_advancements_team >= 1 number store result score Gray_Team visible_scoreboard run scoreboard players get Gray_Team bac_advancements_team
 execute if score Black_Team bac_advancements_team >= 1 number store result score Black_Team visible_scoreboard run scoreboard players get Black_Team bac_advancements_team
 
+function advancement_race:triggers/scoring_mode/team_scoring_modes with storage advancement_race
 function advancement_race:scoreboard/format_teams with storage advancement_race
