@@ -14,6 +14,7 @@ scoreboard objectives add conditions dummy
 scoreboard objectives add border dummy
 scoreboard objectives add number dummy
 scoreboard objectives add joined_on_time dummy
+scoreboard objectives add did_not_decide dummy
 scoreboard objectives add late_team_join dummy
 scoreboard objectives add final_score_advs dummy
 scoreboard objectives add final_score_points dummy
@@ -67,6 +68,6 @@ scoreboard objectives add tp_conveyor_saved dummy
 
 team add spectator Spectators
 team modify spectator color gray
-team modify spectator prefix [{atlas:"minecraft:items",sprite:"minecraft:item/ender_eye",color:white}," "]
+team modify spectator prefix [{atlas:"minecraft:items",sprite:"minecraft:item/ender_eye",color:white,fallback:"[SPEC]"}," "]
 
 execute unless score started conditions matches 1 run function advancement_race:timers/10t_lobby

@@ -19,7 +19,8 @@
     {
       "type": "minecraft:boolean",
       "key": "conveyor_compass",
-      "label": "HUD Conveyor Pointer (may lag)",
+      "label": "HUD Conveyor Pointer",
+      "initial": true,
       "on_true": "1",
       "on_false": "0"
     }
