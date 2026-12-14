@@ -5,6 +5,7 @@ $data modify storage advancement_race time_config set compute default integer {t
 $scoreboard players set id event_type $(type)
 
 $data modify storage advancement_race border_size set value $(border_size)
+data modify storage advancement_race n_border_size set compute default float {type:"minecraft:div",left:{type:"minecraft:storage",storage:"advancement_race",path:"border_size"},right:8}
 
 $scoreboard players set late_player conditions $(late_players)
 

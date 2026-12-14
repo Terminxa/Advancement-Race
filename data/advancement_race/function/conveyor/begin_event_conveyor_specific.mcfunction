@@ -10,4 +10,5 @@ function advancement_race:conveyor/calculate_formatted_speed with storage advanc
 scoreboard players display numberformat conveyoraxis visible_scoreboard fixed {"text":"+X (East)","color":"dark_gray"}
 
 data modify storage advancement_race conveyor_x set from storage advancement_race spawn_x
+data modify storage advancement_race n_conveyor_x set compute default float {type:"minecraft:div",left:{type:"minecraft:storage",storage:"advancement_race",path:"conveyor_x"},right:8}
 function advancement_race:conveyor/conveyor_timer with storage advancement_race

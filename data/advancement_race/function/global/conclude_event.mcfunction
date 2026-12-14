@@ -5,6 +5,8 @@ schedule clear advancement_race:conveyor/10t_compass
 gamemode spectator @a
 worldborder set 500000 0t
 worldborder center 0 0
+execute in the_nether run worldborder set 500000 0t
+execute in the_nether run worldborder center 0 0
 setworldspawn 0 80 0
 
 function advancement_race:global/final_score_format
