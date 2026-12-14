@@ -1,0 +1,127 @@
+    _       _                                                _     ____                
+   / \   __| |_   ____ _ _ __   ___ ___ _ __ ___   ___ _ __ | |_  |  _ \ __ _  ___ ___ 
+  / _ \ / _` \ \ / / _` | '_ \ / __/ _ \ '_ ` _ \ / _ \ '_ \| __| | |_ / _` |/ __/ _ \
+ / ___ \ (_| |\ V / (_| | | | | (_|  __/ | | | | |  __/ | | | |_  |  _ < (_| | (_|  __/
+/_/   \_\__,_| \_/ \__,_|_| |_|\___\___|_| |_| |_|\___|_| |_|\__| |_| \_\__,_|\___\___|
+________________________________________________________________________________________
+
+Version: 1.0 | MC 26.4 | BACAP 1.22
+
+Made by: Terminxa (discord: @terminxa)
+License: All Rights Reserved
+
+Links
+https://modrinth.com/project/adv_race
+https://github.com/Terminxa/Advancement-Race
+
+Thanks for downloading my datapack! I spent an incredibly long amount of time making this
+so I hope you have fun! To get started, place this datapack into a brand new Minecraft world.
+Make sure you also include BlazeandCave's Advancements Pack (BACAP) in the datapacks folder, and any
+other addons you want to use. 
+
+Note: This datapack is not designed for large multiplayer servers. Performance will take a
+hit, especially since BACAP alone will usually cause some performance losses. If you want to
+play races like these in larger multiplayer environments, I recommend you check out the
+official Blaze and Cave Server Events hosted on their Discord server. The Discord invite
+can be found here: https://discord.com/invite/blaze-and-cave-419383460600348673.
+
+
+
+
+Credits & Shoutouts
+________________________________________________________________________________________
+
+Cavinator1
+    Created BlazeandCave's Advancements Pack, which is the only reason this
+    datapack is possible
+
+BAC Event Committee (BlackBird_6, Ktano2o6o8, and others)
+    They run the BAC Server Events in basically the same format as this datapack.
+    The Rounds and Conveyor race types are directly inspired by twists from the
+    events. The events are very fun, I highly recommend you check them out.
+
+Misode's Generators
+    Incredible website for datapacking. Makes it so quick and easy to create
+    dialog screens, advancements, computations, and more. Saved many hours of
+    my time.
+
+Minecraft Commands Discord & Spyglass VSC Extension
+    The Discord was an incredibly helpful resource for figuring out how to do
+    certain things, especially since there are so many past discussions I can
+    refer to. The Spyglass extension for Visual Studio Code also helped tremendously.
+    It made it so much easier to format my commands correctly and also reminded me what
+    data and scoreboards I had stored. 
+
+
+
+
+Supported Addons        (Note: most of these are untested, so please report any issues)
+________________________________________________________________________________________
+
+- BACAP Terralith Version - https://www.planetminecraft.com/data-pack/blazeandcave-s-advancements-pack-terralith-version
+  - Created by: Cavinator1
+  - Displays as: Birch Sapling
+
+- BACAP Enhanced Discoveries - https://modrinth.com/datapack/bacap-enhanced-discoveries
+  - Created by: Komaru Cats
+  - Displays as: Diamond Boots
+
+- BACAP Suggestion Edition - https://www.planetminecraft.com/data-pack/bacap-suggestion-edition
+  - Created by: Elag422
+  - Displays as: Book
+
+- BACAP Complete Collection Edition - https://www.planetminecraft.com/data-pack/bacap-complete-collection-edition
+  - Created by: CoolgirlOmega
+  - Displays as: Nether Star
+
+- BACAP Torture Edition - https://www.planetminecraft.com/data-pack/bacap-torture-edition
+  - Created by: Wolfguy2005
+  - Displayed as: Bone
+
+- BACAP Cereal Dedication - https://www.planetminecraft.com/data-pack/blazeandcave-s-advancements-pack-cereal-dedication
+  - Created by: FixingGlobe
+  - Displayed as: Netherite Hoe
+
+- BACAP New Horizons - https://modrinth.com/datapack/bacap-new-horizons
+  - Created by: honestlytzadok & ashley_dies_alone
+  - Displayed as: Sunflower
+
+- BACAP Determination Edition - https://www.planetminecraft.com/data-pack/bacap-determinaton-edition
+  - Created by: kishbek
+  - Displayed as: Apple
+
+- BACAP Slop Edition - https://modrinth.com/datapack/bacap-slop-edition
+  - Created by: Rounduction
+  - Displayed as: Rotten Flesh
+
+- BACAP Incendium Version - https://www.planetminecraft.com/data-pack/blazeandcave-s-advancements-pack-incendium-version
+  - Created by: Ktano2o6o8
+  - Displayed as: Fire Charge
+
+- BACAP Unlocked Potential - https://codeberg.org/p1k0chu/BACAP-Unlocked-Potential
+  - Created by: p1k0chu
+  - Displayed as: Command Block Minecart
+
+- BACAP3 - https://www.planetminecraft.com/data-pack/blazeandcave-s-advancement-pack-3
+  - Created by: BlackBird_6, Ktano2o6o8, Wolfguy2005, saladbowls, & WeeAngus
+  - Displayed as: Creeper Spawn Egg
+
+- AchieveToDo - https://modrinth.com/mod/achievetodo
+  - Created by: diskria
+  - Displayed as: Barrier
+
+- BACAP End Edition - https://modrinth.com/datapack/bacap-end-edition
+  - Created by: Pokerhok
+  - Displayed as: Eye of Ender
+
+
+
+
+Artificial Intelligence / Generative AI
+________________________________________________________________________________________
+
+This project was NOT assisted by AI in any form and this will likely be the
+case for all future versions. All code and design decisions were made by me.
+
+I included this disclosure because unfortunately a lot of new Minecraft content is
+AI-assisted to some degree and I think that is quite lame. (especially for datapacks)
