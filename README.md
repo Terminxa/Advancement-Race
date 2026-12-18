@@ -2,6 +2,7 @@
 
 
 # 🏆 Advancement Race
+⭐ **Objective:** Get as many Advancements as you can! BlazeandCave's Advancements Pack (BACAP) has loads of Advancements for basically everything, so nearly every aspect of Minecraft is represented in some way. This makes it a perfect demonstration of game sense and thinking under pressure, since there are countless routes to maximize Advancements. Additionally, random world generation and customizable settings make each race different from the last, keeping the experience fresh.
 
 ## Overview:
 - 🌴 **Works in any environment** (Singleplayer, LAN, Multiplayer)
@@ -24,7 +25,7 @@
  
 - 🎖️ **Advancement Goals** (to track your personal bests or however you want to use it i guess)
  
-- 🏆 **Gamerules & BACAP Config** (Item Rewards, Trophies, Immediate Respawn, Keep Inventory, Locator Bar, and PVP)
+- 🏆 **Game Rules & BACAP Config** (Item Rewards, Trophies, Immediate Respawn, Keep Inventory, Locator Bar, and PVP)
 
 - 🌍 **Works with every addon** (each addon has an icon that appears on the scoreboard when in use and are included in scores)
 
@@ -43,6 +44,11 @@
 6️⃣ **Host: Configure Race Type options** if Conveyor or Rounds is enabled. Once you have made your selections, you can start the race and begin the countdown to the event starting.
 
 7️⃣ **Play the race!**
+
+#️⃣ Notes:
+- 🟦 **Keep the race on the same version**: Updating the Data Pack or Minecraft during a race will likely cause it to break.
+- 🟦 **Do not disable the Data Pack mid-race**: Even if it is reenabled, the Data Pack will not run anymore. However, scores will still be tracked through BACAP, so you can manually change the scoreboard to bac_advancements to see your progress. If you are having issues, please reach out to me on Discord or GitHub for support.
+  - This is not a problem if you leave your world or stop your server. This is only a problem if it is manually removed from the ``datapacks`` folder or disabled with the ``/datapack`` command.
 
 ## More information:
 
